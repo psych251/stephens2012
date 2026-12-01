@@ -255,6 +255,14 @@ read_phase <- function(id) {
                                                          as.logical(race_white_only)))),
            anagrams_solved = as.numeric(anagrams_solved))
 
+  # Screener retry (not preregistered; reported, never used as an exclusion rule here): a
+  # session whose browser (anonymous uid) had an earlier session that answered "No" to "Are
+  # you a freshman?". Used only by the Phase 2 sensitivity analysis.
+  d <- d |>
+    group_by(uid) |>
+    mutate(screener_retry = map_lgl(started_at, \(t) any(eligible %in% FALSE & started_at < t))) |>
+    ungroup()
+
   rules <- list(
     "Started"                          = rep(TRUE, nrow(d)),
     "Consented"                        = d$participant_id %in% consented,
@@ -1122,6 +1130,31 @@ if (!is.null(res2) && res2$min_cell_n < 2) {
 fu2 <- if (!is.null(res2)) simple_effects(phase2$keep)
 if (!is.null(fu2) && nrow(fu2) > 0) {
   fu2 |> knitr::kable(digits = 3, caption = "Phase 2 follow-up tests, as in Phase 1 and the original (p. 1190), each an ANCOVA with the same covariates.")
+}
+```
+
+```{r}
+#| label: phase2-screener-sensitivity
+#| eval: !expr have_phase2
+# Sensitivity analysis (not preregistered; the preregistration did not anticipate it): some
+# participants answered "No" to "Are you a freshman?", reloaded the page and answered "Yes".
+# Their second session passes the preregistered inclusion criterion, so the confirmatory test
+# keeps them; this table also reports the key test without them. Identified by the anonymous
+# browser uid (screener_retry, in read_phase), so no Prolific ids are needed.
+retry_n <- sum(phase2$keep$screener_retry)
+sens <- compact(list(
+  "As preregistered (screener retries kept)" = res2,
+  "Screener retries excluded"                = fit_ancova(filter(phase2$keep, !screener_retry))
+))
+if (length(sens) > 0) {
+  imap_dfr(sens, ~ tibble(Analysis = .y, N = .x$N,
+                          `Smallest cell` = .x$min_cell_n,
+                          `Difference of differences [95% CI]` = sprintf("%.1f [%.1f, %.1f]", .x$estimate, .x$ci_low, .x$ci_high),
+                          `F` = sprintf("F(1, %d) = %.2f", .x$df2, .x$F), p = sprintf("%.3f", .x$p),
+                          `Partial η²` = sprintf("%.3f", .x$eta_p2))) |>
+    knitr::kable(caption = sprintf("Phase 2 sensitivity analysis (not preregistered): the key test with and without the %d analysed participant(s) who answered \"No\" to the freshman question, reloaded, and answered \"Yes\".", retry_n))
+} else {
+  message("Phase 2 sensitivity analysis not run yet: the ANCOVA needs every cell represented.")
 }
 ```
 
