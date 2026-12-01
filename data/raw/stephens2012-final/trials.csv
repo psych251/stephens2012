@@ -1,4 +1,327 @@
 participant_id,trial_index,task,condition,trial_type,rt,response,time_elapsed,stimulus,plugin_version,experiment_id,consented,question_times_ms,freshman,eligible,letter,letter_format,reveal_ms,reveal_steps,letter_time_ms,letter_max_scroll,letter_min_ms,letter_reveal_last_ms,letter_after_last_ms,view_history,action,time_left_ms,item_id,anagram,solution,gilhooly_br,presentation,attempt_index,focus_losses,timed_out,skipped,correct,anagrams_solved,reason,mc_individually_motivated,mc_work_together,first_gen,age,hs_gpa,race_white_only
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,0,consent,interdependent,html-button-response,7077,0,7084,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,1,eligibility,interdependent,survey,1834,"{""freshman"":""Yes""}",8960,,4.0.0,stephens2012-final,,"{""freshman"":1848}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,2,letter,interdependent,html-button-response,100957,0,109917,,2.1.0,stephens2012-final,,,,,interdependent,reveal,"[0,2644,4360,5727,7129,10359,15145,45728,69978,79079,90895,98196]",12,100957,1,45000,98196,2761,,,,,,,,,,,,,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,3,cover_story,interdependent,instructions,5147,,115066,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":5146}]",,,,,,,,,,,,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,4,anagram_instructions,interdependent,instructions,11165,,126233,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":11165}]",,,,,,,,,,,,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,5,anagram,interdependent,anagram,28898,,155132,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,571102,pilot,OLPTI,pilot,74,1,0,0,false,true,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,6,anagram,interdependent,anagram,22147,,177282,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,548952,entry,RTYNE,entry,91,1,1,0,false,true,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,7,anagram,interdependent,anagram,47914,,225198,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,501036,fruit,IUFTR,fruit,75,1,2,0,false,true,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,8,anagram,interdependent,anagram,39765,,264964,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,461270,orbit,RTIOB,orbit,124,1,3,0,false,true,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,9,anagram,interdependent,anagram,49665,,314629,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,411605,glove,OGELV,glove,27,1,4,0,false,true,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,10,anagram,interdependent,anagram,37448,cabin,352078,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,374156,cabin,BNIAC,cabin,62,1,5,0,false,false,true,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,11,anagram,interdependent,anagram,41999,virus,394078,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,332156,virus,RSUIV,virus,84,1,6,0,false,true,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,12,anagram,interdependent,anagram,69915,,463993,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,262241,doubt,OBDTU,doubt,47,1,7,0,false,true,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,13,anagram,interdependent,anagram,59698,,523691,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,202542,tulip,ITPLU,tulip,98,1,8,0,false,true,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,14,anagram,interdependent,anagram,76849,visor,600539,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,125694,visor,RSIVO,visor,97,1,9,0,false,false,true,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,15,anagram,interdependent,anagram,46617,lunch,647156,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,79078,lunch,NHULC,lunch,23,1,10,0,false,false,true,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,16,anagram,interdependent,anagram,49898,,697054,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,29180,lyric,IRLCY,lyric,85,1,11,0,false,true,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,17,anagram,interdependent,anagram,20868,album,717922,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,8312,album,LMUBA,album,120,1,12,0,false,false,true,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,18,anagram,interdependent,anagram,8311,,726235,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,timeout,0,opera,REPAO,opera,98,1,13,0,true,false,,,,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,19,anagram_end,interdependent,html-button-response,1782,0,728020,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""time"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,4,time,,,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,20,manipulation_check,interdependent,survey,14155,"{""mc_individually_motivated"":6,""mc_work_together"":5}",742210,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":7536,""mc_work_together"":6631}",,,,,,,,,,,,,,,,,,,,,,,,,4,,6,5,,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,21,demographics,interdependent,survey,160388,"{""parent1_education"":""graduate"",""parent2_education"":""bachelors"",""household_income"":8,""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""asian"",""white""],""hs_gpa"":4}",902652,,4.0.0,stephens2012-final,,"{""parent1_education"":3493,""parent2_education"":6400,""household_income"":9598,""age"":7220,""gender"":1948,""sex"":1766,""race"":2821,""hs_gpa"":127148}",,,,,,,,,,,,,,,,,,,,,,,,,4,,,,false,18,4,false
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,22,final_questions,interdependent,survey,4103,"{""outside_help"":""No""}",906770,,4.0.0,stephens2012-final,,"{""outside_help"":4109}",,,,,,,,,,,,,,,,,,,,,,,,,4,,,,false,,,
+2txYYw8kW4ZAZSQgNmOZ6kj6U1b2-a5f38fad,23,debrief,interdependent,html-button-response,33294,0,940065,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,false,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,0,consent,interdependent,html-button-response,2719,0,2736,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,1,eligibility,interdependent,survey,1984,"{""freshman"":""Yes""}",4760,,4.0.0,stephens2012-final,,"{""freshman"":1998}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,2,letter,interdependent,html-button-response,66689,0,71453,,2.1.0,stephens2012-final,,,,,interdependent,reveal,"[0,1207,1974,2490,3340,4073,4790,5456,6090,6724,7324,7857]",12,66689,1,45000,7857,58832,,,,,,,,,,,,,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,3,cover_story,interdependent,instructions,1412,,72867,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":1411}]",,,,,,,,,,,,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,4,anagram_instructions,interdependent,instructions,40665,,113534,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":40665}]",,,,,,,,,,,,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,5,anagram,interdependent,anagram,19116,,132652,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,580882,apron,RNPAO,apron,149,1,0,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,6,anagram,interdependent,anagram,21230,,153885,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,559650,glove,OGELV,glove,27,1,1,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,7,anagram,interdependent,anagram,9564,,163451,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,550084,pilot,OLPTI,pilot,74,1,2,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,8,anagram,interdependent,anagram,7618,world,171071,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,542464,world,DLWRO,world,2,1,3,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,9,anagram,interdependent,anagram,3846,doubt,174919,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,538615,doubt,OBDTU,doubt,47,1,4,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,10,anagram,interdependent,anagram,10198,opera,185119,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,528415,opera,REPAO,opera,98,1,5,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,11,anagram,interdependent,anagram,40114,bluma,225235,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,488299,album,LMUBA,album,120,1,6,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,12,anagram,interdependent,anagram,11066,lunch,236304,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,477231,lunch,NHULC,lunch,23,1,7,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,13,anagram,interdependent,anagram,20480,,256786,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,456749,tempo,EOPTM,tempo,110,1,8,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,14,anagram,interdependent,anagram,6982,visor,263769,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,449765,visor,RSIVO,visor,97,1,9,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,15,anagram,interdependent,anagram,33315,orbit,297087,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,416448,orbit,RTIOB,orbit,124,1,10,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,16,anagram,interdependent,anagram,2531,honey,299620,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,413915,honey,YNOHE,honey,30,1,11,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,17,anagram,interdependent,anagram,21082,,320703,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,392831,lyric,IRLCY,lyric,85,1,12,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,18,anagram,interdependent,anagram,7414,futir,328119,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,385415,fruit,IUFTR,fruit,75,1,13,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,19,anagram,interdependent,anagram,15999,,344120,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,369415,knife,IENKF,knife,112,1,14,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,20,anagram,interdependent,anagram,12548,,356669,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,356865,uncle,LCNEU,uncle,91,1,15,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,21,anagram,interdependent,anagram,39647,,396318,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,317216,virus,RSUIV,virus,84,1,16,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,22,anagram,interdependent,anagram,18099,,414419,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,299115,tulip,ITPLU,tulip,98,1,17,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,23,anagram,interdependent,anagram,54749,cinab,469170,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,244365,cabin,BNIAC,cabin,62,1,18,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,24,anagram,interdependent,anagram,19915,tryne,489087,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,224447,entry,RTYNE,entry,91,1,19,0,false,false,false,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,25,anagram,interdependent,anagram,6615,,495704,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,217831,apron,RNPAO,apron,149,2,20,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,26,anagram,interdependent,anagram,58830,,554535,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,158999,glove,OGELV,glove,27,2,21,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,27,anagram,interdependent,anagram,54001,pilot,608539,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,104995,pilot,OLPTI,pilot,74,2,22,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,28,anagram,interdependent,anagram,56962,,665505,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,48030,album,LMUBA,album,120,2,23,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,29,anagram,interdependent,anagram,48029,,713536,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,timeout,0,tempo,EOPTM,tempo,110,2,24,0,true,false,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,30,anagram_end,interdependent,html-button-response,3080,0,716619,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""time"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,8,time,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,31,manipulation_check,interdependent,survey,18577,"{""mc_individually_motivated"":7,""mc_work_together"":7}",735227,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":15555,""mc_work_together"":3033}",,,,,,,,,,,,,,,,,,,,,,,,,8,,7,7,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,32,demographics,interdependent,survey,29376,"{""parent1_education"":""graduate"",""parent2_education"":""bachelors"",""household_income"":""none"",""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""asian""],""hs_gpa"":4}",764626,,4.0.0,stephens2012-final,,"{""parent1_education"":3397,""parent2_education"":1600,""household_income"":1833,""age"":4151,""gender"":2684,""sex"":4216,""race"":7016,""hs_gpa"":4485}",,,,,,,,,,,,,,,,,,,,,,,,,8,,,,false,18,4,false
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,33,final_questions,interdependent,survey,3954,"{""outside_help"":""No""}",768590,,4.0.0,stephens2012-final,,"{""outside_help"":3957}",,,,,,,,,,,,,,,,,,,,,,,,,8,,,,false,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-3d39b251,34,debrief,interdependent,html-button-response,18678,0,787270,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,false,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,0,consent,interdependent,html-button-response,3839,0,3854,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,1,eligibility,interdependent,survey,2108,"{""freshman"":""Yes""}",5991,,4.0.0,stephens2012-final,,"{""freshman"":2119}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,2,letter,interdependent,html-button-response,45609,0,51603,,2.1.0,stephens2012-final,,,,,interdependent,reveal,"[0,1789,2624,3256,4823,5590,6357,7257,8107,8823,9590,10490]",12,45609,1,45000,10490,35119,,,,,,,,,,,,,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,3,cover_story,interdependent,instructions,2646,,54252,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":2646}]",,,,,,,,,,,,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,4,anagram_instructions,interdependent,instructions,1531,,55785,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":1531}]",,,,,,,,,,,,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,5,anagram,interdependent,anagram,4567,tulip,60355,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,595432,tulip,ITPLU,tulip,98,1,0,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,6,anagram,interdependent,anagram,3358,doubt,63715,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,592072,doubt,OBDTU,doubt,47,1,1,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,7,anagram,interdependent,anagram,1671,honey,65388,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,590398,honey,YNOHE,honey,30,1,2,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,8,anagram,interdependent,anagram,9351,orbit,74742,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,581045,orbit,RTIOB,orbit,124,1,3,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,9,anagram,interdependent,anagram,13159,,87903,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,567883,entry,RTYNE,entry,91,1,4,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,10,anagram,interdependent,anagram,5030,,92935,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,562851,apron,RNPAO,apron,149,1,5,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,11,anagram,interdependent,anagram,2532,,95469,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,560317,cabin,BNIAC,cabin,62,1,6,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,12,anagram,interdependent,anagram,4381,,99852,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,555935,fruit,IUFTR,fruit,75,1,7,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,13,anagram,interdependent,anagram,6184,lunch,106038,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,549749,lunch,NHULC,lunch,23,1,8,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,14,anagram,interdependent,anagram,2031,visor,108071,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,547716,visor,RSIVO,visor,97,1,9,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,15,anagram,interdependent,anagram,8146,,116219,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,539568,virus,RSUIV,virus,84,1,10,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,16,anagram,interdependent,anagram,8361,uncle,124581,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,531205,uncle,LCNEU,uncle,91,1,11,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,17,anagram,interdependent,anagram,1647,world,126230,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,529557,world,DLWRO,world,2,1,12,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,18,anagram,interdependent,anagram,4171,me,130402,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,525384,tempo,EOPTM,tempo,110,1,13,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,19,anagram,interdependent,anagram,1782,,132186,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,523601,album,LMUBA,album,120,1,14,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,20,anagram,interdependent,anagram,3232,,135419,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,520367,knife,IENKF,knife,112,1,15,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,21,anagram,interdependent,anagram,4683,,140103,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,515684,lyric,IRLCY,lyric,85,1,16,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,22,anagram,interdependent,anagram,5430,,145535,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,510251,pilot,OLPTI,pilot,74,1,17,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,23,anagram,interdependent,anagram,14102,opera,159639,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,496147,opera,REPAO,opera,98,1,18,0,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,24,anagram,interdependent,anagram,39806,glove,199447,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,456340,glove,OGELV,glove,27,1,19,2,false,false,true,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,25,anagram,interdependent,anagram,21470,,220919,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,434868,entry,RTYNE,entry,91,2,20,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,26,anagram,interdependent,anagram,18764,,239685,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,416102,apron,RNPAO,apron,149,2,21,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,27,anagram,interdependent,anagram,99716,,339418,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,316369,cabin,BNIAC,cabin,62,2,22,0,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,28,anagram,interdependent,anagram,267997,,607419,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,48369,fruit,IUFTR,fruit,75,2,23,1,false,true,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,29,anagram,interdependent,anagram,48368,,655789,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,timeout,0,virus,RSUIV,virus,84,2,24,0,true,false,,,,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,30,anagram_end,interdependent,html-button-response,2139,0,657933,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""time"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,10,time,,,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,31,manipulation_check,interdependent,survey,26790,"{""mc_individually_motivated"":7,""mc_work_together"":7}",684756,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":24101,""mc_work_together"":2700}",,,,,,,,,,,,,,,,,,,,,,,,,10,,7,7,,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,32,demographics,interdependent,survey,21076,"{""parent1_education"":""bachelors"",""parent2_education"":""graduate"",""household_income"":""none"",""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""asian""],""hs_gpa"":4}",705855,,4.0.0,stephens2012-final,,"{""parent1_education"":3715,""parent2_education"":2249,""household_income"":1851,""age"":4001,""gender"":1931,""sex"":2618,""race"":2401,""hs_gpa"":2316}",,,,,,,,,,,,,,,,,,,,,,,,,10,,,,false,18,4,false
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,33,final_questions,interdependent,survey,4116,"{""outside_help"":""No""}",709986,,4.0.0,stephens2012-final,,"{""outside_help"":4121}",,,,,,,,,,,,,,,,,,,,,,,,,10,,,,false,,,
+36PTnL6eZ8Mpkmsswjgr2gAKVgs2-8e85dfc6,34,debrief,interdependent,html-button-response,28861,0,738849,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,,false,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-52858a07,0,consent,interdependent,html-button-response,44554,1,44567,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,false,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,0,consent,independent,html-button-response,1574,0,1583,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,1,eligibility,independent,survey,19887,"{""freshman"":""Yes""}",21513,,4.0.0,stephens2012-final,,"{""freshman"":19909}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,2,letter,independent,html-button-response,640436,0,661953,,2.1.0,stephens2012-final,,,,,independent,reveal,"[0,72992,102172,103562,125190,136784,169431,172443,284870,368175,387249,459778]",12,640436,1,45000,459778,180658,,,,,,,,,,,,,,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,3,cover_story,independent,instructions,3117,,665077,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":3117}]",,,,,,,,,,,,,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,4,anagram_instructions,independent,instructions,21927,,687007,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":21927}]",,,,,,,,,,,,,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,5,anagram,independent,anagram,25981,lircy,712993,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,574017,lyric,IRLCY,lyric,85,1,0,0,false,false,false,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,6,anagram,independent,anagram,21909,canib,734907,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,552103,cabin,BNIAC,cabin,62,1,1,0,false,false,false,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,7,anagram,independent,anagram,5329,doubt,740240,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,546770,doubt,OBDTU,doubt,47,1,2,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,8,anagram,independent,anagram,22969,futir,763212,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,523797,fruit,IUFTR,fruit,75,1,3,0,false,false,false,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,9,anagram,independent,anagram,22851,visor,786066,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,500943,visor,RSIVO,visor,97,1,4,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,10,anagram,independent,anagram,41159,robit,827229,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,459779,orbit,RTIOB,orbit,124,1,5,0,false,false,false,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,11,anagram,independent,anagram,34383,opera,861615,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,425394,opera,REPAO,opera,98,1,6,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,12,anagram,independent,anagram,18643,virus,880262,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,406747,virus,RSUIV,virus,84,1,7,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,13,anagram,independent,anagram,30776,uncle,911040,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,375969,uncle,LCNEU,uncle,91,1,8,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,14,anagram,independent,anagram,27892,vogle,938935,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,348074,glove,OGELV,glove,27,1,9,0,false,false,false,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,15,anagram,independent,anagram,48006,bluma,986945,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,300065,album,LMUBA,album,120,1,10,0,false,false,false,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,16,anagram,independent,anagram,35805,,1022753,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,264256,tempo,EOPTM,tempo,110,1,11,0,false,true,,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,17,anagram,independent,anagram,6070,world,1028825,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,258184,world,DLWRO,world,2,1,12,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,18,anagram,independent,anagram,12974,tulip,1041802,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,245207,tulip,ITPLU,tulip,98,1,13,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,19,anagram,independent,anagram,25364,knife,1067170,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,219839,knife,IENKF,knife,112,1,14,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,20,anagram,independent,anagram,8130,pilot,1075303,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,211706,pilot,OLPTI,pilot,74,1,15,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,21,anagram,independent,anagram,4836,honey,1080141,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,206868,honey,YNOHE,honey,30,1,16,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,22,anagram,independent,anagram,72630,,1152775,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,134235,apron,RNPAO,apron,149,1,17,0,false,true,,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,23,anagram,independent,anagram,14951,lunch,1167729,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,119280,lunch,NHULC,lunch,23,1,18,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,24,anagram,independent,anagram,40330,,1208062,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,78946,entry,RTYNE,entry,91,1,19,0,false,true,,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,25,anagram,independent,anagram,40072,tempo,1248137,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,38872,tempo,EOPTM,tempo,110,2,20,0,false,false,true,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,26,anagram,independent,anagram,38871,,1287012,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,timeout,0,apron,RNPAO,apron,149,2,21,0,true,false,,,,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,27,anagram_end,independent,html-button-response,4462,0,1291482,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""time"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,12,time,,,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,28,manipulation_check,independent,survey,12147,"{""mc_individually_motivated"":5,""mc_work_together"":7}",1303673,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":6834,""mc_work_together"":5335}",,,,,,,,,,,,,,,,,,,,,,,,,12,,5,7,,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,29,demographics,independent,survey,37740,"{""parent1_education"":""graduate"",""parent2_education"":""bachelors"",""household_income"":""none"",""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""asian""],""hs_gpa"":4}",1341438,,4.0.0,stephens2012-final,,"{""parent1_education"":8875,""parent2_education"":4858,""household_income"":6066,""age"":3965,""gender"":3131,""sex"":2648,""race"":3702,""hs_gpa"":4501}",,,,,,,,,,,,,,,,,,,,,,,,,12,,,,false,18,4,false
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,30,final_questions,independent,survey,6080,"{""outside_help"":""Yes""}",1347532,,4.0.0,stephens2012-final,,"{""outside_help"":6085}",,,,,,,,,,,,,,,,,,,,,,,,,12,,,,false,,,
+4EsobNMVmvRkVyGsKFlSliSgKE83-872497f3,31,debrief,independent,html-button-response,2409,0,1349944,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,,false,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,0,consent,interdependent,html-button-response,1671,0,1673,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,1,eligibility,interdependent,survey,2535,"{""freshman"":""Yes""}",4228,,4.0.0,stephens2012-final,,"{""freshman"":2543}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,2,letter,interdependent,html-button-response,55208,0,59439,,2.1.0,stephens2012-final,,,,,interdependent,reveal,"[0,1784,3267,4251,5267,5922,6542,7250,7800,8366,8951,9508]",12,55208,1,45000,9508,45700,,,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,3,cover_story,interdependent,instructions,1664,,61104,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":1664}]",,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,4,anagram_instructions,interdependent,instructions,1186,,62292,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":1186}]",,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,5,anagram,interdependent,anagram,36120,virus,98475,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,563818,virus,RSUIV,virus,84,1,0,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,6,anagram,interdependent,anagram,7266,tulip,105742,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,556550,tulip,ITPLU,tulip,98,1,1,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,7,anagram,interdependent,anagram,4620,lunch,110363,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,551930,lunch,NHULC,lunch,23,1,2,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,8,anagram,interdependent,anagram,5965,fruit,116329,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,545963,fruit,IUFTR,fruit,75,1,3,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,9,anagram,interdependent,anagram,11106,knife,127437,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,534855,knife,IENKF,knife,112,1,4,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,10,anagram,interdependent,anagram,15743,album,143181,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,519111,album,LMUBA,album,120,1,5,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,11,anagram,interdependent,anagram,4825,lyric,148007,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,514285,lyric,IRLCY,lyric,85,1,6,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,12,anagram,interdependent,anagram,83520,ribo,231529,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,430764,orbit,RTIOB,orbit,124,1,7,0,false,true,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,13,anagram,interdependent,anagram,7660,cabin,239190,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,423102,cabin,BNIAC,cabin,62,1,8,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,14,anagram,interdependent,anagram,24527,volge,263719,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,398574,glove,OGELV,glove,27,1,9,0,false,false,false,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,15,anagram,interdependent,anagram,27539,mepot,291259,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,371033,tempo,EOPTM,tempo,110,1,10,0,false,false,false,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,16,anagram,interdependent,anagram,3655,world,294916,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,367377,world,DLWRO,world,2,1,11,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,17,anagram,interdependent,anagram,3582,honey,298499,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,363793,honey,YNOHE,honey,30,1,12,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,18,anagram,interdependent,anagram,12789,apron,311289,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,351003,apron,RNPAO,apron,149,1,13,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,19,anagram,interdependent,anagram,13975,opera,325265,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,337028,opera,REPAO,opera,98,1,14,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,20,anagram,interdependent,anagram,4520,visor,329787,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,332506,visor,RSIVO,visor,97,1,15,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,21,anagram,interdependent,anagram,31835,tubdo,361624,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,300669,doubt,OBDTU,doubt,47,1,16,0,false,false,false,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,22,anagram,interdependent,anagram,5198,pilot,366823,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,295469,pilot,OLPTI,pilot,74,1,17,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,23,anagram,interdependent,anagram,28993,entry,395818,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,266474,entry,RTYNE,entry,91,1,18,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,24,anagram,interdependent,anagram,7152,uncle,402973,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,259320,uncle,LCNEU,uncle,91,1,19,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,25,anagram,interdependent,anagram,6316,ribot,409290,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,253003,orbit,RTIOB,orbit,124,2,20,0,false,false,false,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,26,anagram_end,interdependent,html-button-response,2164,0,411457,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""finished"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,16,finished,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,27,manipulation_check,interdependent,survey,9694,"{""mc_individually_motivated"":6,""mc_work_together"":7}",421181,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":5408,""mc_work_together"":4301}",,,,,,,,,,,,,,,,,,,,,,,,,16,,6,7,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,28,demographics,interdependent,survey,26857,"{""parent1_education"":""graduate"",""parent2_education"":""graduate"",""household_income"":8,""age"":18,""gender"":""Man"",""sex"":""Male"",""race"":[""latino""],""hs_gpa"":4}",448058,,4.0.0,stephens2012-final,,"{""parent1_education"":5413,""parent2_education"":4566,""household_income"":2376,""age"":2858,""gender"":2292,""sex"":2493,""race"":2223,""hs_gpa"":4640}",,,,,,,,,,,,,,,,,,,,,,,,,16,,,,false,18,4,false
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,29,final_questions,interdependent,survey,5644,"{""outside_help"":""No""}",453713,,4.0.0,stephens2012-final,,"{""outside_help"":5648}",,,,,,,,,,,,,,,,,,,,,,,,,16,,,,false,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-651ab697,30,debrief,interdependent,html-button-response,1221,0,454936,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,,false,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-933035e1,0,consent,independent,html-button-response,2102,0,2107,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,0,consent,interdependent,html-button-response,1651,0,1658,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,1,eligibility,interdependent,survey,3067,"{""freshman"":""Yes""}",4762,,4.0.0,stephens2012-final,,"{""freshman"":3085}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,2,letter,interdependent,html-button-response,118004,0,122768,,2.1.0,stephens2012-final,,,,,interdependent,reveal,"[0,2507,3275,3866,5116,5849,6501,7174,7784,8383,8882,9516]",12,118004,1,45000,9516,108488,,,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,3,cover_story,interdependent,instructions,4024,,126795,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":4024}]",,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,4,anagram_instructions,interdependent,instructions,2430,,129227,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":2430}]",,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,5,anagram,interdependent,anagram,3424,entry,132653,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,596574,entry,RTYNE,entry,91,1,0,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,6,anagram,interdependent,anagram,11263,opera,143919,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,585309,opera,REPAO,opera,98,1,1,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,7,anagram,interdependent,anagram,5545,lunch,149465,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,579762,lunch,NHULC,lunch,23,1,2,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,8,anagram,interdependent,anagram,56167,potem,205634,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,523593,tempo,EOPTM,tempo,110,1,3,0,false,false,false,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,9,anagram,interdependent,anagram,3121,visor,208758,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,520470,visor,RSIVO,visor,97,1,4,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,10,anagram,interdependent,anagram,34565,apron,243325,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,485903,apron,RNPAO,apron,149,1,5,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,11,anagram,interdependent,anagram,20792,fruit,264119,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,465108,fruit,IUFTR,fruit,75,1,6,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,12,anagram,interdependent,anagram,4815,cabin,268936,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,460291,cabin,BNIAC,cabin,62,1,7,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,13,anagram,interdependent,anagram,4607,lyric,273545,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,455683,lyric,IRLCY,lyric,85,1,8,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,14,anagram,interdependent,anagram,9719,tulip,283266,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,445962,tulip,ITPLU,tulip,98,1,9,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,15,anagram,interdependent,anagram,3110,honey,286378,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,442850,honey,YNOHE,honey,30,1,10,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,16,anagram,interdependent,anagram,14826,glove,301206,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,428022,glove,OGELV,glove,27,1,11,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,17,anagram,interdependent,anagram,7887,virus,309095,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,420133,virus,RSUIV,virus,84,1,12,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,18,anagram,interdependent,anagram,16596,album,325692,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,403535,album,LMUBA,album,120,1,13,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,19,anagram,interdependent,anagram,26738,orbit,352432,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,376796,orbit,RTIOB,orbit,124,1,14,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,20,anagram,interdependent,anagram,12980,pilot,365414,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,363813,pilot,OLPTI,pilot,74,1,15,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,21,anagram,interdependent,anagram,20709,doubt,386126,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,343102,doubt,OBDTU,doubt,47,1,16,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,22,anagram,interdependent,anagram,9822,uncle,395950,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,333278,uncle,LCNEU,uncle,91,1,17,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,23,anagram,interdependent,anagram,3572,knife,399523,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,329704,knife,IENKF,knife,112,1,18,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,24,anagram,interdependent,anagram,2078,world,401603,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,327625,world,DLWRO,world,2,1,19,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,25,anagram_end,interdependent,html-button-response,3238,0,404844,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""finished"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,19,finished,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,26,manipulation_check,interdependent,survey,9072,"{""mc_individually_motivated"":7,""mc_work_together"":7}",413941,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":4833,""mc_work_together"":4249}",,,,,,,,,,,,,,,,,,,,,,,,,19,,7,7,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,27,demographics,interdependent,survey,22938,"{""parent1_education"":""graduate"",""parent2_education"":""graduate"",""household_income"":8,""age"":18,""gender"":""Man"",""sex"":""Male"",""race"":[""latino""],""hs_gpa"":4}",436898,,4.0.0,stephens2012-final,,"{""parent1_education"":4014,""parent2_education"":3074,""household_income"":2102,""age"":3015,""gender"":1975,""sex"":2449,""race"":2905,""hs_gpa"":3408}",,,,,,,,,,,,,,,,,,,,,,,,,19,,,,false,18,4,false
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,28,final_questions,interdependent,survey,8396,"{""outside_help"":""No""}",445306,,4.0.0,stephens2012-final,,"{""outside_help"":8399}",,,,,,,,,,,,,,,,,,,,,,,,,19,,,,false,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-bd987c16,29,debrief,interdependent,html-button-response,46007,0,491314,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,19,,,,false,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,0,consent,interdependent,html-button-response,2271,0,2318,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,1,eligibility,interdependent,survey,2006,"{""freshman"":""Yes""}",4357,,4.0.0,stephens2012-final,,"{""freshman"":2019}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,2,letter,interdependent,html-button-response,46003,0,50362,,2.1.0,stephens2012-final,,,,,interdependent,reveal,"[0,3448,4256,4858,6491,7406,8790,9549,10108,10574,11073,11481]",12,46003,1,45000,11481,34522,,,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,3,cover_story,interdependent,instructions,6427,,56791,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":6427}]",,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,4,anagram_instructions,interdependent,instructions,13056,,69849,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":13056}]",,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,5,anagram,interdependent,anagram,6032,Pilor,75883,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,593967,pilot,OLPTI,pilot,74,1,0,0,false,false,false,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,6,anagram,interdependent,anagram,47560,Volge,123444,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,546405,glove,OGELV,glove,27,1,1,0,false,false,false,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,7,anagram,interdependent,anagram,18189,opera,141636,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,528214,opera,REPAO,opera,98,1,2,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,8,anagram,interdependent,anagram,7332,world,148970,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,520880,world,DLWRO,world,2,1,3,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,9,anagram,interdependent,anagram,3564,album,152536,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,517313,album,LMUBA,album,120,1,4,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,10,anagram,interdependent,anagram,7013,lunch,159551,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,510298,lunch,NHULC,lunch,23,1,5,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,11,anagram,interdependent,anagram,70719,pomet,230272,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,439578,tempo,EOPTM,tempo,110,1,6,0,false,false,false,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,12,anagram,interdependent,anagram,18270,orbit,248544,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,421306,orbit,RTIOB,orbit,124,1,7,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,13,anagram,interdependent,anagram,14831,cyril,263377,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,406473,lyric,IRLCY,lyric,85,1,8,0,false,false,false,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,14,anagram,interdependent,anagram,6589,cabin,269967,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,399882,cabin,BNIAC,cabin,62,1,9,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-d6255ab7,15,anagram,interdependent,anagram,10454,visor,280423,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,389426,visor,RSIVO,visor,97,1,10,0,false,false,true,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-fbae59cd,0,consent,interdependent,html-button-response,1648,0,1651,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4PYQFzbp87Z4XaHlpT7NxRr7ybG3-fbae59cd,1,eligibility,interdependent,survey,2607,"{""freshman"":""Yes""}",4280,,4.0.0,stephens2012-final,,"{""freshman"":2616}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 6KMowAo9LDaz2i6hCwvaM1wMptf1-b8b6ddba,0,consent,interdependent,html-button-response,3179,0,3192,"
       <div class=""consent"">
         <h2>Consent</h2>
@@ -160,6 +483,186 @@ FdgTT4CvtKVdlAEO8nl63pAaYzv2-99c443e1,27,manipulation_check,interdependent,surve
 FdgTT4CvtKVdlAEO8nl63pAaYzv2-99c443e1,28,demographics,interdependent,survey,90087,"{""parent1_education"":""bachelors"",""parent2_education"":""bachelors"",""household_income"":""none"",""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""white""],""hs_gpa"":3.89}",1266290,,4.0.0,stephens2012-final,,"{""parent1_education"":25055,""parent2_education"":7234,""household_income"":6268,""age"":5069,""gender"":2601,""sex"":2817,""race"":2952,""hs_gpa"":38095}",,,,,,,,,,,,,,,,,,,,,,,,,9,,,,false,18,3.89,true
 FdgTT4CvtKVdlAEO8nl63pAaYzv2-99c443e1,29,final_questions,interdependent,survey,5779,"{""outside_help"":""No""}",1272089,,4.0.0,stephens2012-final,,"{""outside_help"":5785}",,,,,,,,,,,,,,,,,,,,,,,,,9,,,,false,,,
 FdgTT4CvtKVdlAEO8nl63pAaYzv2-99c443e1,30,debrief,interdependent,html-button-response,74980,0,1347071,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,false,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,0,consent,independent,html-button-response,2077,0,2084,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,1,eligibility,independent,survey,2497,"{""freshman"":""Yes""}",4626,,4.0.0,stephens2012-final,,"{""freshman"":2517}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,2,letter,independent,html-button-response,48372,0,53001,,2.1.0,stephens2012-final,,,,,independent,reveal,"[0,2008,3542,6492,9058,11741,15213,21108,28708,35241,40675,46708]",12,48372,1,45000,46708,1664,,,,,,,,,,,,,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,3,cover_story,independent,instructions,3362,,56367,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":3362}]",,,,,,,,,,,,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,4,anagram_instructions,independent,instructions,14647,,71016,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":14647}]",,,,,,,,,,,,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,5,anagram,independent,anagram,41615,,112633,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,558385,tulip,ITPLU,tulip,98,1,0,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,6,anagram,independent,anagram,50464,,163101,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,507917,pilot,OLPTI,pilot,74,1,1,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,7,anagram,independent,anagram,13979,,177082,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,493935,virus,RSUIV,virus,84,1,2,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,8,anagram,independent,anagram,66449,,243533,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,427484,album,LMUBA,album,120,1,3,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,9,anagram,independent,anagram,66313,orbit,309848,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,361169,orbit,RTIOB,orbit,124,1,4,0,false,false,true,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,10,anagram,independent,anagram,38063,glove,347915,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,323103,glove,OGELV,glove,27,1,5,0,false,false,true,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,11,anagram,independent,anagram,6796,finke,354715,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,316303,knife,IENKF,knife,112,1,6,0,false,false,false,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,12,anagram,independent,anagram,21597,renty,376314,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,294704,entry,RTYNE,entry,91,1,7,0,false,false,false,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,13,anagram,independent,anagram,20914,,397231,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,273787,uncle,LCNEU,uncle,91,1,8,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,14,anagram,independent,anagram,50579,ponar,447814,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,223204,apron,RNPAO,apron,149,1,9,0,false,false,false,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,15,anagram,independent,anagram,16050,lircy,463866,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,207151,lyric,IRLCY,lyric,85,1,10,0,false,false,false,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,16,anagram,independent,anagram,12923,bican,476792,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,194226,cabin,BNIAC,cabin,62,1,11,0,false,false,false,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,17,anagram,independent,anagram,21752,topem,498547,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,172471,tempo,EOPTM,tempo,110,1,12,0,false,false,false,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,18,anagram,independent,anagram,12780,honey,511330,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,159687,honey,YNOHE,honey,30,1,13,0,false,false,true,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,19,anagram,independent,anagram,9166,fu,520498,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,150519,fruit,IUFTR,fruit,75,1,14,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,20,anagram,independent,anagram,2662,,523163,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,147855,visor,RSIVO,visor,97,1,15,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,21,anagram,independent,anagram,24446,,547612,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,123405,opera,REPAO,opera,98,1,16,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,22,anagram,independent,anagram,9231,,556846,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,114172,lunch,NHULC,lunch,23,1,17,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,23,anagram,independent,anagram,24213,do,581062,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,89955,doubt,OBDTU,doubt,47,1,18,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,24,anagram,independent,anagram,12346,,593412,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,77606,world,DLWRO,world,2,1,19,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,25,anagram,independent,anagram,64865,tupil,658279,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,12739,tulip,ITPLU,tulip,98,2,20,0,false,true,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,26,anagram,independent,anagram,12737,toil,671019,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,timeout,0,pilot,OLPTI,pilot,74,2,21,0,true,false,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,27,anagram_end,independent,html-button-response,1954,0,672978,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""time"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,3,time,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,28,manipulation_check,independent,survey,43146,"{""mc_individually_motivated"":6,""mc_work_together"":6}",716151,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":38924,""mc_work_together"":4231}",,,,,,,,,,,,,,,,,,,,,,,,,3,,6,6,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,29,demographics,independent,survey,91162,"{""parent1_education"":""graduate"",""parent2_education"":""bachelors"",""household_income"":6,""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""white""],""hs_gpa"":4}",807334,,4.0.0,stephens2012-final,,"{""parent1_education"":5252,""parent2_education"":24733,""household_income"":11398,""age"":4653,""gender"":5947,""sex"":7751,""race"":3249,""hs_gpa"":28185}",,,,,,,,,,,,,,,,,,,,,,,,,3,,,,false,18,4,true
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,30,final_questions,independent,survey,76013,"{""outside_help"":""No""}",883365,,4.0.0,stephens2012-final,,"{""outside_help"":76020}",,,,,,,,,,,,,,,,,,,,,,,,,3,,,,false,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-248a4ac5,31,debrief,independent,html-button-response,19891,0,903259,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,false,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-cac6c6d3,0,consent,independent,html-button-response,1398,0,1404,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+GwE7sUFOhFNcbUA9zmRX0JlHgBM2-cac6c6d3,1,eligibility,independent,survey,3284,"{""freshman"":""Yes""}",4729,,4.0.0,stephens2012-final,,"{""freshman"":3301}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,0,consent,independent,html-button-response,2806,0,2815,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,1,eligibility,independent,survey,2153,"{""freshman"":""Yes""}",5005,,4.0.0,stephens2012-final,,"{""freshman"":2169}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,2,letter,independent,html-button-response,46407,0,51414,,2.1.0,stephens2012-final,,,,,independent,reveal,"[0,1929,2947,3562,4896,7912,8929,10362,11362,12079,12979,13579]",12,46407,1,45000,13579,32828,,,,,,,,,,,,,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,3,cover_story,independent,instructions,5114,,56530,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":5114}]",,,,,,,,,,,,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,4,anagram_instructions,independent,instructions,17921,,74453,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":17921}]",,,,,,,,,,,,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,5,anagram,independent,anagram,4776,virus,79230,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,595223,virus,RSUIV,virus,84,1,0,0,false,false,true,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,6,anagram,independent,anagram,18998,fruit,98230,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,576224,fruit,IUFTR,fruit,75,1,1,0,false,false,true,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,7,anagram,independent,anagram,22865,,121096,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,553357,entry,RTYNE,entry,91,1,2,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,8,anagram,independent,anagram,11982,,133080,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,541374,honey,YNOHE,honey,30,1,3,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,9,anagram,independent,anagram,19415,,152496,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,521957,pilot,OLPTI,pilot,74,1,4,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,10,anagram,independent,anagram,20048,onpar,172546,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,501907,apron,RNPAO,apron,149,1,5,0,false,false,false,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,11,anagram,independent,anagram,5381,tulip,177929,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,496524,tulip,ITPLU,tulip,98,1,6,0,false,false,true,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,12,anagram,independent,anagram,12799,,190729,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,483724,lyric,IRLCY,lyric,85,1,7,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,13,anagram,independent,anagram,16314,,207046,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,467407,knife,IENKF,knife,112,1,8,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,14,anagram,independent,anagram,8533,chuln,215580,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,458873,lunch,NHULC,lunch,23,1,9,0,false,false,false,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,15,anagram,independent,anagram,5398,world,220980,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,453473,world,DLWRO,world,2,1,10,0,false,false,true,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,16,anagram,independent,anagram,22665,dubot,243646,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,430807,doubt,OBDTU,doubt,47,1,11,0,false,false,false,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,17,anagram,independent,anagram,15515,,259163,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,415290,album,LMUBA,album,120,1,12,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,18,anagram,independent,anagram,32565,glove,291730,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,382724,glove,OGELV,glove,27,1,13,0,false,false,true,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,19,anagram,independent,anagram,32082,t,323813,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,350641,orbit,RTIOB,orbit,124,1,14,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,20,anagram,independent,anagram,6382,visor,330197,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,344257,visor,RSIVO,visor,97,1,15,0,false,false,true,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,21,anagram,independent,anagram,12498,culen,342696,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,331757,uncle,LCNEU,uncle,91,1,16,0,false,false,false,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,22,anagram,independent,anagram,14515,banic,357213,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,317240,cabin,BNIAC,cabin,62,1,17,0,false,false,false,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,23,anagram,independent,anagram,13948,repoa,371163,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,303290,opera,REPAO,opera,98,1,18,0,false,false,false,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,24,anagram,independent,anagram,21599,potem,392763,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,281690,tempo,EOPTM,tempo,110,1,19,0,false,false,false,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,25,anagram,independent,anagram,20965,renty,413730,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,260724,entry,RTYNE,entry,91,2,20,0,false,false,false,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,26,anagram,independent,anagram,5281,honey,419012,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,255441,honey,YNOHE,honey,30,2,21,0,false,false,true,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,27,anagram,independent,anagram,24165,polit,443179,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,231275,pilot,OLPTI,pilot,74,2,22,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,28,anagram,independent,anagram,10699,cliry,453879,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,220574,lyric,IRLCY,lyric,85,2,23,0,false,false,false,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,29,anagram,independent,anagram,8399,knife,462279,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,212174,knife,IENKF,knife,112,2,24,0,false,false,true,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,30,anagram,independent,anagram,52515,lau,514795,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,159658,album,LMUBA,album,120,2,25,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,31,anagram,independent,anagram,35165,,549962,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,124492,orbit,RTIOB,orbit,124,2,26,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,32,anagram,independent,anagram,22499,pilot,572462,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,101991,pilot,OLPTI,pilot,74,3,27,0,false,false,true,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,33,anagram,independent,anagram,29698,,602161,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,72292,album,LMUBA,album,120,3,28,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,34,anagram,independent,anagram,27316,tobir,629478,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,44975,orbit,RTIOB,orbit,124,3,29,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,35,anagram,independent,anagram,18265,,647745,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,26709,album,LMUBA,album,120,4,30,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,36,anagram,independent,anagram,16065,,663811,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,10642,orbit,RTIOB,orbit,124,4,31,0,false,true,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,37,anagram,independent,anagram,10641,baulm,674454,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,timeout,0,album,LMUBA,album,120,5,32,0,true,false,,,,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,38,anagram_end,independent,html-button-response,1121,0,675579,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""time"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,9,time,,,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,39,manipulation_check,independent,survey,10763,"{""mc_individually_motivated"":7,""mc_work_together"":7}",686367,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":6674,""mc_work_together"":4098}",,,,,,,,,,,,,,,,,,,,,,,,,9,,7,7,,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,40,demographics,independent,survey,38964,"{""parent1_education"":""graduate"",""parent2_education"":""graduate"",""household_income"":8,""age"":19,""gender"":""Man"",""sex"":""Male"",""race"":[""white"",""latino""],""hs_gpa"":3.7}",725350,,4.0.0,stephens2012-final,,"{""parent1_education"":9435,""parent2_education"":5450,""household_income"":6234,""age"":3167,""gender"":1966,""sex"":1998,""race"":2868,""hs_gpa"":7850}",,,,,,,,,,,,,,,,,,,,,,,,,9,,,,false,19,3.7,false
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,41,final_questions,independent,survey,5503,"{""outside_help"":""No""}",730864,,4.0.0,stephens2012-final,,"{""outside_help"":5507}",,,,,,,,,,,,,,,,,,,,,,,,,9,,,,false,,,
+H3HPS7MClgPuRrq9fymGMm4lsZF2-009d1b96,42,debrief,independent,html-button-response,44429,0,775295,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,false,,,
+IMWVjXd2qSckdpTBQePhAuezs163-0d888adb,0,consent,interdependent,html-button-response,1635,0,1636,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-74a52843,0,consent,interdependent,html-button-response,1620,0,1622,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,0,consent,interdependent,html-button-response,4041,0,4045,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,1,eligibility,interdependent,survey,2853,"{""freshman"":""Yes""}",6920,,4.0.0,stephens2012-final,,"{""freshman"":2861}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,2,letter,interdependent,html-button-response,46888,0,53810,,2.1.0,stephens2012-final,,,,,interdependent,reveal,"[0,10761,11579,12144,13512,15229,16446,17213,17829,18363,18795,19162]",12,46888,1,45000,19162,27726,,,,,,,,,,,,,,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,3,cover_story,interdependent,instructions,2115,,55926,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":2115}]",,,,,,,,,,,,,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,4,anagram_instructions,interdependent,instructions,16667,,72593,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":16667}]",,,,,,,,,,,,,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,5,anagram,interdependent,anagram,2731,word,75326,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,597268,world,DLWRO,world,2,1,0,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,6,anagram,interdependent,anagram,17722,vosir,93051,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,579543,visor,RSIVO,visor,97,1,1,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,7,anagram,interdependent,anagram,30371,luma,123425,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,549168,album,LMUBA,album,120,1,2,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,8,anagram,interdependent,anagram,4438,bot,127866,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,544728,doubt,OBDTU,doubt,47,1,3,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,9,anagram,interdependent,anagram,6079,fein,133947,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,538647,knife,IENKF,knife,112,1,4,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,10,anagram,interdependent,anagram,24240,lunch,158190,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,514404,lunch,NHULC,lunch,23,1,5,0,false,false,true,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,11,anagram,interdependent,anagram,31512,tempo,189704,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,482889,tempo,EOPTM,tempo,110,1,6,0,false,false,true,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,12,anagram,interdependent,anagram,6206,honey,195911,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,476683,honey,YNOHE,honey,30,1,7,0,false,false,true,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,13,anagram,interdependent,anagram,12036,tulip,207949,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,464644,tulip,ITPLU,tulip,98,1,8,0,false,false,true,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,14,anagram,interdependent,anagram,29009,cabin,236960,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,435634,cabin,BNIAC,cabin,62,1,9,0,false,false,true,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,15,anagram,interdependent,anagram,61448,,298409,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,374185,pilot,OLPTI,pilot,74,1,10,0,false,true,,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,16,anagram,interdependent,anagram,16162,govel,314573,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,358021,glove,OGELV,glove,27,1,11,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,17,anagram,interdependent,anagram,26877,apron,341452,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,331142,apron,RNPAO,apron,149,1,12,0,false,false,true,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,18,anagram,interdependent,anagram,48402,virus,389855,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,282738,virus,RSUIV,virus,84,1,13,0,false,false,true,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,19,anagram,interdependent,anagram,46728,nerty,436584,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,236010,entry,RTYNE,entry,91,1,14,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,20,anagram,interdependent,anagram,55503,cliry,492089,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,180505,lyric,IRLCY,lyric,85,1,15,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,21,anagram,interdependent,anagram,7334,borit,499425,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,173169,orbit,RTIOB,orbit,124,1,16,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,22,anagram,interdependent,anagram,41733,turif,541159,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,131435,fruit,IUFTR,fruit,75,1,17,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,23,anagram,interdependent,anagram,7525,,548686,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,123908,opera,REPAO,opera,98,1,18,0,false,true,,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,24,anagram,interdependent,anagram,26938,culen,575625,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,96969,uncle,LCNEU,uncle,91,1,19,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,25,anagram,interdependent,anagram,4634,opilt,580261,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,92333,pilot,OLPTI,pilot,74,2,20,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,26,anagram,interdependent,anagram,15427,oreap,595690,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,76904,opera,REPAO,opera,98,2,21,0,false,false,false,,,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,27,anagram_end,interdependent,html-button-response,2228,0,597919,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""finished"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,7,finished,,,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,28,manipulation_check,interdependent,survey,10652,"{""mc_individually_motivated"":7,""mc_work_together"":5}",608607,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":6250,""mc_work_together"":4415}",,,,,,,,,,,,,,,,,,,,,,,,,7,,7,5,,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,29,demographics,interdependent,survey,30361,"{""parent1_education"":""some_college"",""parent2_education"":""bachelors"",""household_income"":8,""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""white""],""hs_gpa"":4}",638985,,4.0.0,stephens2012-final,,"{""parent1_education"":5435,""parent2_education"":5030,""household_income"":3104,""age"":3464,""gender"":2935,""sex"":1884,""race"":2184,""hs_gpa"":6330}",,,,,,,,,,,,,,,,,,,,,,,,,7,,,,false,18,4,true
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,30,final_questions,interdependent,survey,5477,"{""outside_help"":""No""}",644469,,4.0.0,stephens2012-final,,"{""outside_help"":5480}",,,,,,,,,,,,,,,,,,,,,,,,,7,,,,false,,,
+IMWVjXd2qSckdpTBQePhAuezs163-9b3d3d88,31,debrief,interdependent,html-button-response,41347,0,685870,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,,false,,,
 JvdT1o5Iv8WK58o2fXhafPrlitl2-12582921,0,consent,independent,html-button-response,6665,0,6704,"
       <div class=""consent"">
         <h2>Consent</h2>
@@ -207,6 +710,66 @@ JvdT1o5Iv8WK58o2fXhafPrlitl2-12582921,31,manipulation_check,independent,survey,1
 JvdT1o5Iv8WK58o2fXhafPrlitl2-12582921,32,demographics,independent,survey,31398,"{""parent1_education"":""graduate"",""parent2_education"":""graduate"",""household_income"":8,""age"":19,""gender"":""Woman"",""sex"":""Female"",""race"":[""white""],""hs_gpa"":4}",825555,,4.0.0,stephens2012-final,,"{""parent1_education"":4819,""parent2_education"":4117,""household_income"":3733,""age"":3267,""gender"":2167,""sex"":2017,""race"":2614,""hs_gpa"":8671}",,,,,,,,,,,,,,,,,,,,,,,,,11,,,,false,19,4,true
 JvdT1o5Iv8WK58o2fXhafPrlitl2-12582921,33,final_questions,independent,survey,6020,"{""outside_help"":""No""}",831586,,4.0.0,stephens2012-final,,"{""outside_help"":6024}",,,,,,,,,,,,,,,,,,,,,,,,,11,,,,false,,,
 JvdT1o5Iv8WK58o2fXhafPrlitl2-12582921,34,debrief,independent,html-button-response,49061,0,880649,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,false,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,0,consent,interdependent,html-button-response,3151,0,3159,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,1,eligibility,interdependent,survey,1881,"{""freshman"":""Yes""}",5064,,4.0.0,stephens2012-final,,"{""freshman"":1891}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,2,letter,interdependent,html-button-response,108093,0,113158,,2.1.0,stephens2012-final,,,,,interdependent,reveal,"[0,4352,8602,39019,41053,47935,51502,73569,82552,89485,95968,102602]",12,108093,1,45000,102602,5491,,,,,,,,,,,,,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,3,cover_story,interdependent,instructions,5582,,118741,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":5582}]",,,,,,,,,,,,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,4,anagram_instructions,interdependent,instructions,13415,,132157,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":13415}]",,,,,,,,,,,,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,5,anagram,interdependent,anagram,14733,,146891,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,585267,cabin,BNIAC,cabin,62,1,0,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,6,anagram,interdependent,anagram,2335,lunch,149227,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,582930,lunch,NHULC,lunch,23,1,1,0,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,7,anagram,interdependent,anagram,7529,,156757,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,575400,entry,RTYNE,entry,91,1,2,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,8,anagram,interdependent,anagram,5937,visor,162695,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,569462,visor,RSIVO,visor,97,1,3,0,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,9,anagram,interdependent,anagram,10058,orbit,172753,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,559404,orbit,RTIOB,orbit,124,1,4,0,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,10,anagram,interdependent,anagram,7473,vogel,180227,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,551930,glove,OGELV,glove,27,1,5,0,false,false,false,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,11,anagram,interdependent,anagram,10812,,191040,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,541118,doubt,OBDTU,doubt,47,1,6,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,12,anagram,interdependent,anagram,9216,,200256,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,531901,fruit,IUFTR,fruit,75,1,7,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,13,anagram,interdependent,anagram,8283,apore,208540,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,523617,opera,REPAO,opera,98,1,8,0,false,false,false,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,14,anagram,interdependent,anagram,3014,honey,211554,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,520603,honey,YNOHE,honey,30,1,9,0,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,15,anagram,interdependent,anagram,12729,uncle,224283,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,507874,uncle,LCNEU,uncle,91,1,10,0,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,16,anagram,interdependent,anagram,29972,,254256,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,477902,lyric,IRLCY,lyric,85,1,11,1,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,17,anagram,interdependent,anagram,14610,pilot,268867,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,463290,pilot,OLPTI,pilot,74,1,12,0,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,18,anagram,interdependent,anagram,25754,,294622,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,437535,album,LMUBA,album,120,1,13,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,19,anagram,interdependent,anagram,23449,,318072,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,414086,apron,RNPAO,apron,149,1,14,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,20,anagram,interdependent,anagram,3983,world,322055,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,410102,world,DLWRO,world,2,1,15,0,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,21,anagram,interdependent,anagram,19675,potem,341731,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,390426,tempo,EOPTM,tempo,110,1,16,1,false,false,false,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,22,anagram,interdependent,anagram,15989,,357721,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,374436,virus,RSUIV,virus,84,1,17,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,23,anagram,interdependent,anagram,23090,knnif,380812,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,351345,knife,IENKF,knife,112,1,18,1,false,false,false,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,24,anagram,interdependent,anagram,5477,tulip,386291,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,345867,tulip,ITPLU,tulip,98,1,19,0,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,25,anagram,interdependent,anagram,18947,bianc,405239,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,326919,cabin,BNIAC,cabin,62,2,20,0,false,false,false,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,26,anagram,interdependent,anagram,11372,entry,416611,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,315546,entry,RTYNE,entry,91,2,21,0,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,27,anagram,interdependent,anagram,25108,,441720,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,290437,doubt,OBDTU,doubt,47,2,22,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,28,anagram,interdependent,anagram,26822,fruit,468543,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,263614,fruit,IUFTR,fruit,75,2,23,1,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,29,anagram,interdependent,anagram,33792,,502336,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,229821,lyric,IRLCY,lyric,85,2,24,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,30,anagram,interdependent,anagram,20683,,523019,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,209138,album,LMUBA,album,120,2,25,1,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,31,anagram,interdependent,anagram,28899,,551919,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,180239,apron,RNPAO,apron,149,2,26,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,32,anagram,interdependent,anagram,17082,,569002,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,163155,virus,RSUIV,virus,84,2,27,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,33,anagram,interdependent,anagram,16016,,585019,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,147139,doubt,OBDTU,doubt,47,3,28,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,34,anagram,interdependent,anagram,7426,lyric,592446,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,139711,lyric,IRLCY,lyric,85,3,29,0,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,35,anagram,interdependent,anagram,2447,album,594894,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,137264,album,LMUBA,album,120,3,30,0,false,false,true,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,36,anagram,interdependent,anagram,22974,,617868,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,114289,apron,RNPAO,apron,149,3,31,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,37,anagram,interdependent,anagram,12815,,630685,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,101473,virus,RSUIV,virus,84,3,32,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,38,anagram,interdependent,anagram,10982,,641668,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,90490,doubt,OBDTU,doubt,47,4,33,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,39,anagram,interdependent,anagram,51249,,693120,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,39037,apron,RNPAO,apron,149,4,34,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,40,anagram,interdependent,anagram,11850,,704970,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,27187,virus,RSUIV,virus,84,4,35,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,41,anagram,interdependent,anagram,23532,,728503,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,3654,doubt,OBDTU,doubt,47,5,36,0,false,true,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,42,anagram,interdependent,anagram,3654,,732158,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,timeout,0,apron,RNPAO,apron,149,5,37,0,true,false,,,,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,43,anagram_end,interdependent,html-button-response,1560,0,733720,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""time"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,12,time,,,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,44,manipulation_check,interdependent,survey,16483,"{""mc_individually_motivated"":2,""mc_work_together"":7}",750223,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":13643,""mc_work_together"":2849}",,,,,,,,,,,,,,,,,,,,,,,,,12,,2,7,,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,45,demographics,interdependent,survey,44035,"{""parent1_education"":""graduate"",""parent2_education"":""graduate"",""household_income"":8,""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""white""],""hs_gpa"":3.9}",794272,,4.0.0,stephens2012-final,,"{""parent1_education"":5056,""parent2_education"":3283,""household_income"":8833,""age"":3266,""gender"":2667,""sex"":3100,""race"":2217,""hs_gpa"":15616}",,,,,,,,,,,,,,,,,,,,,,,,,12,,,,false,18,3.9,true
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,46,final_questions,interdependent,survey,5174,"{""outside_help"":""No""}",799455,,4.0.0,stephens2012-final,,"{""outside_help"":5177}",,,,,,,,,,,,,,,,,,,,,,,,,12,,,,false,,,
+KJV01OeRvUfFOYL5tF9cyw0gegJ2-e87731cd,47,debrief,interdependent,html-button-response,28797,0,828253,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,,false,,,
 KJaSYCJ6vnbSiiKWPUMzDBw2s5z1-8a4abbc4,0,consent,independent,html-button-response,3013,0,3016,"
       <div class=""consent"">
         <h2>Consent</h2>
@@ -561,6 +1124,116 @@ Y8i9pXMlb3Zy9aD0DoDX6lLQZfF3-2eb0e01b,42,manipulation_check,independent,survey,1
 Y8i9pXMlb3Zy9aD0DoDX6lLQZfF3-2eb0e01b,43,demographics,independent,survey,140574,"{""parent1_education"":""some_college"",""parent2_education"":""not_applicable"",""household_income"":4,""age"":19,""gender"":""Woman"",""sex"":""Female"",""race"":[""white""],""hs_gpa"":3.95}",913427,,4.0.0,stephens2012-final,,"{""parent1_education"":10881,""parent2_education"":3151,""household_income"":14085,""age"":6965,""gender"":3382,""sex"":2733,""race"":3801,""hs_gpa"":95582}",,,,,,,,,,,,,,,,,,,,,,,,,11,,,,true,19,3.95,true
 Y8i9pXMlb3Zy9aD0DoDX6lLQZfF3-2eb0e01b,44,final_questions,independent,survey,6614,"{""outside_help"":""No""}",920060,,4.0.0,stephens2012-final,,"{""outside_help"":6621}",,,,,,,,,,,,,,,,,,,,,,,,,11,,,,true,,,
 Y8i9pXMlb3Zy9aD0DoDX6lLQZfF3-2eb0e01b,45,debrief,independent,html-button-response,35344,0,955406,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,true,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,0,consent,interdependent,html-button-response,1811,0,1822,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,1,eligibility,interdependent,survey,1774,"{""freshman"":""Yes""}",3639,,4.0.0,stephens2012-final,,"{""freshman"":1788}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,2,letter,interdependent,html-button-response,58328,0,61970,,2.1.0,stephens2012-final,,,,,interdependent,reveal,"[0,3756,5341,7280,8892,14104,16894,28444,31717,38258,44011,53802]",12,58328,1,45000,53802,4526,,,,,,,,,,,,,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,3,cover_story,interdependent,instructions,2413,,64387,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":2413}]",,,,,,,,,,,,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,4,anagram_instructions,interdependent,instructions,58621,,123011,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":58621}]",,,,,,,,,,,,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,5,anagram,interdependent,anagram,6857,entry,129872,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,593140,entry,RTYNE,entry,91,1,0,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,6,anagram,interdependent,anagram,38265,cabin,168140,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,554872,cabin,BNIAC,cabin,62,1,1,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,7,anagram,interdependent,anagram,50482,doubt,218625,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,504387,doubt,OBDTU,doubt,47,1,2,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,8,anagram,interdependent,anagram,11610,tulip,230238,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,492773,tulip,ITPLU,tulip,98,1,3,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,9,anagram,interdependent,anagram,23813,fruit,254054,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,468957,fruit,IUFTR,fruit,75,1,4,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,10,anagram,interdependent,anagram,92929,,346986,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,376025,opera,REPAO,opera,98,1,5,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,11,anagram,interdependent,anagram,30292,tibor,377281,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,345731,orbit,RTIOB,orbit,124,1,6,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,12,anagram,interdependent,anagram,11896,pitol,389180,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,333832,pilot,OLPTI,pilot,74,1,7,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,13,anagram,interdependent,anagram,14757,world,403940,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,319072,world,DLWRO,world,2,1,8,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,14,anagram,interdependent,anagram,49102,cryil,453044,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,269968,lyric,IRLCY,lyric,85,1,9,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,15,anagram,interdependent,anagram,4209,honey,457256,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,265756,honey,YNOHE,honey,30,1,10,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,16,anagram,interdependent,anagram,5639,lunch,462896,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,260115,lunch,NHULC,lunch,23,1,11,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,17,anagram,interdependent,anagram,23877,,486775,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,236238,glove,OGELV,glove,27,1,12,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,18,anagram,interdependent,anagram,22456,,509234,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,213778,virus,RSUIV,virus,84,1,13,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,19,anagram,interdependent,anagram,15829,baulm,525064,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,197947,album,LMUBA,album,120,1,14,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,20,anagram,interdependent,anagram,16192,,541258,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,181753,apron,RNPAO,apron,149,1,15,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,21,anagram,interdependent,anagram,10312,knife,551572,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,171440,knife,IENKF,knife,112,1,16,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,22,anagram,interdependent,anagram,3383,visor,554957,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,168055,visor,RSIVO,visor,97,1,17,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,23,anagram,interdependent,anagram,16783,,571743,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,151269,uncle,LCNEU,uncle,91,1,18,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,24,anagram,interdependent,anagram,16272,,588016,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,134995,tempo,EOPTM,tempo,110,1,19,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,25,anagram,interdependent,anagram,21510,,609528,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,113483,opera,REPAO,opera,98,2,20,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,26,anagram,interdependent,anagram,10284,glove,619813,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,103199,glove,OGELV,glove,27,2,21,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,27,anagram,interdependent,anagram,8490,,628304,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,94707,virus,RSUIV,virus,84,2,22,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,28,anagram,interdependent,anagram,23396,,651702,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,71310,apron,RNPAO,apron,149,2,23,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,29,anagram,interdependent,anagram,20246,,671949,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,51062,uncle,LCNEU,uncle,91,2,24,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,30,anagram,interdependent,anagram,20515,,692467,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,30545,tempo,EOPTM,tempo,110,2,25,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,31,anagram,interdependent,anagram,7427,,699895,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,23116,opera,REPAO,opera,98,3,26,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,32,anagram,interdependent,anagram,4636,suvir,704533,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,18478,virus,RSUIV,virus,84,3,27,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,33,anagram,interdependent,anagram,6856,panor,711391,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,11621,apron,RNPAO,apron,149,3,28,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,34,anagram,interdependent,anagram,7392,clune,718785,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,4227,uncle,LCNEU,uncle,91,3,29,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,35,anagram,interdependent,anagram,4226,mo,723013,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,timeout,0,tempo,EOPTM,tempo,110,3,30,0,true,false,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,36,anagram_end,interdependent,html-button-response,1488,0,724507,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""time"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,11,time,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,37,manipulation_check,interdependent,survey,16103,"{""mc_individually_motivated"":6,""mc_work_together"":5}",740648,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":9192,""mc_work_together"":6926}",,,,,,,,,,,,,,,,,,,,,,,,,11,,6,5,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,38,demographics,interdependent,survey,49834,"{""parent1_education"":""graduate"",""parent2_education"":""graduate"",""household_income"":8,""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""white""],""hs_gpa"":4}",790510,,4.0.0,stephens2012-final,,"{""parent1_education"":7185,""parent2_education"":3224,""household_income"":2896,""age"":3604,""gender"":3046,""sex"":3136,""race"":2281,""hs_gpa"":24466}",,,,,,,,,,,,,,,,,,,,,,,,,11,,,,false,18,4,true
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,39,final_questions,interdependent,survey,7133,"{""outside_help"":""No""}",797667,,4.0.0,stephens2012-final,,"{""outside_help"":7145}",,,,,,,,,,,,,,,,,,,,,,,,,11,,,,false,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-0d960ac6,40,debrief,interdependent,html-button-response,21036,0,818706,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,false,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,0,consent,independent,html-button-response,2007,0,2017,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,1,eligibility,independent,survey,2326,"{""freshman"":""Yes""}",4386,,4.0.0,stephens2012-final,,"{""freshman"":2339}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,2,letter,independent,html-button-response,53182,0,57573,,2.1.0,stephens2012-final,,,,,independent,reveal,"[0,1709,2436,3713,4820,6777,8886,11165,15254,18178,20272,23705]",12,53182,1,45000,23705,29477,,,,,,,,,,,,,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,3,cover_story,independent,instructions,5646,,63223,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":5646}]",,,,,,,,,,,,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,4,anagram_instructions,independent,instructions,3636,,66860,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":3636}]",,,,,,,,,,,,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,5,anagram,independent,anagram,3508,world,70369,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,596491,world,DLWRO,world,2,1,0,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,6,anagram,independent,anagram,23579,,93950,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,572910,pilot,OLPTI,pilot,74,1,1,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,7,anagram,independent,anagram,8841,,102792,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,564068,uncle,LCNEU,uncle,91,1,2,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,8,anagram,independent,anagram,10059,tulip,112854,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,554007,tulip,ITPLU,tulip,98,1,3,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,9,anagram,independent,anagram,8259,,121115,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,545745,virus,RSUIV,virus,84,1,4,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,10,anagram,independent,anagram,15406,,136523,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,530337,tempo,EOPTM,tempo,110,1,5,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,11,anagram,independent,anagram,3153,fruit,139678,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,527183,fruit,IUFTR,fruit,75,1,6,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,12,anagram,independent,anagram,2592,lunch,142272,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,524588,lunch,NHULC,lunch,23,1,7,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,13,anagram,independent,anagram,2315,honey,144590,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,522271,honey,YNOHE,honey,30,1,8,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,14,anagram,independent,anagram,6194,baulm,150786,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,516075,album,LMUBA,album,120,1,9,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,15,anagram,independent,anagram,11355,,162142,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,504718,orbit,RTIOB,orbit,124,1,10,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,16,anagram,independent,anagram,4260,visor,166403,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,500457,visor,RSIVO,visor,97,1,11,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,17,anagram,independent,anagram,18188,,184593,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,482268,lyric,IRLCY,lyric,85,1,12,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,18,anagram,independent,anagram,3292,knife,187887,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,478974,knife,IENKF,knife,112,1,13,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,19,anagram,independent,anagram,9998,doubt,197887,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,468973,doubt,OBDTU,doubt,47,1,14,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,20,anagram,independent,anagram,3720,entry,201609,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,465252,entry,RTYNE,entry,91,1,15,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,21,anagram,independent,anagram,6038,,207649,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,459212,apron,RNPAO,apron,149,1,16,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,22,anagram,independent,anagram,6456,cabin,214106,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,452755,cabin,BNIAC,cabin,62,1,17,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,23,anagram,independent,anagram,7328,,221436,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,445424,opera,REPAO,opera,98,1,18,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,24,anagram,independent,anagram,9188,vogel,230626,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,436234,glove,OGELV,glove,27,1,19,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,25,anagram,independent,anagram,20967,pilot,251594,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,415266,pilot,OLPTI,pilot,74,2,20,0,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,26,anagram,independent,anagram,21763,,273360,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,393501,uncle,LCNEU,uncle,91,2,21,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,27,anagram,independent,anagram,17323,,290684,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,376176,virus,RSUIV,virus,84,2,22,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,28,anagram,independent,anagram,23047,,313732,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,353128,tempo,EOPTM,tempo,110,2,23,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,29,anagram,independent,anagram,18756,tibor,332490,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,334371,orbit,RTIOB,orbit,124,2,24,1,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,30,anagram,independent,anagram,11324,cyril,343816,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,323044,lyric,IRLCY,lyric,85,2,25,1,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,31,anagram,independent,anagram,15160,panor,358978,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,307883,apron,RNPAO,apron,149,2,26,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,32,anagram,independent,anagram,17414,opera,376395,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,290466,opera,REPAO,opera,98,2,27,1,false,false,true,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,33,anagram,independent,anagram,12244,vogel,388642,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,278219,glove,OGELV,glove,27,2,28,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,34,anagram,independent,anagram,11930,,400574,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,266286,uncle,LCNEU,uncle,91,3,29,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,35,anagram,independent,anagram,5077,suvir,405654,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,261207,virus,RSUIV,virus,84,3,30,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,36,anagram,independent,anagram,15036,,420692,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,246169,tempo,EOPTM,tempo,110,3,31,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,37,anagram,independent,anagram,12585,,433278,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,233582,uncle,LCNEU,uncle,91,4,32,0,false,true,,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,38,anagram,independent,anagram,10195,pomet,443476,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,223384,tempo,EOPTM,tempo,110,4,33,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,39,anagram,independent,anagram,1352,lunce,444831,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,222030,uncle,LCNEU,uncle,91,5,34,0,false,false,false,,,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,40,anagram_end,independent,html-button-response,1309,0,446144,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""finished"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,12,finished,,,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,41,manipulation_check,independent,survey,11335,"{""mc_individually_motivated"":6,""mc_work_together"":6}",457516,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":8431,""mc_work_together"":2917}",,,,,,,,,,,,,,,,,,,,,,,,,12,,6,6,,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,42,demographics,independent,survey,21525,"{""parent1_education"":""graduate"",""parent2_education"":""graduate"",""household_income"":8,""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""white""],""hs_gpa"":4}",479067,,4.0.0,stephens2012-final,,"{""parent1_education"":3205,""parent2_education"":2857,""household_income"":2248,""age"":2415,""gender"":2631,""sex"":1743,""race"":2747,""hs_gpa"":3685}",,,,,,,,,,,,,,,,,,,,,,,,,12,,,,false,18,4,true
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,43,final_questions,independent,survey,3094,"{""outside_help"":""No""}",482175,,4.0.0,stephens2012-final,,"{""outside_help"":3099}",,,,,,,,,,,,,,,,,,,,,,,,,12,,,,false,,,
+ZlOKrK37UBUkVDxXgHKONOG51RC3-9a21f6b3,44,debrief,independent,html-button-response,13640,0,495817,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,,false,,,
 b4bLDUCc5oNOUftK5vDuOUrDuuW2-249b0d05,0,consent,interdependent,html-button-response,2571,0,2584,"
       <div class=""consent"">
         <h2>Consent</h2>
@@ -666,6 +1339,57 @@ d3Le9EFjH1a7bANS7VeLPJMPMMy1-c160392a,34,manipulation_check,interdependent,surve
 d3Le9EFjH1a7bANS7VeLPJMPMMy1-c160392a,35,demographics,interdependent,survey,60848,"{""parent1_education"":""graduate"",""parent2_education"":""graduate"",""household_income"":""none"",""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""asian""],""hs_gpa"":4}",738571,,4.0.0,stephens2012-final,,"{""parent1_education"":10685,""parent2_education"":25807,""household_income"":4478,""age"":3090,""gender"":4746,""sex"":3284,""race"":2154,""hs_gpa"":6612}",,,,,,,,,,,,,,,,,,,,,,,,,9,,,,false,18,4,false
 d3Le9EFjH1a7bANS7VeLPJMPMMy1-c160392a,36,final_questions,interdependent,survey,6264,"{""outside_help"":""No""}",744847,,4.0.0,stephens2012-final,,"{""outside_help"":6269}",,,,,,,,,,,,,,,,,,,,,,,,,9,,,,false,,,
 d3Le9EFjH1a7bANS7VeLPJMPMMy1-c160392a,37,debrief,interdependent,html-button-response,30791,0,775639,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,false,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-5c18a2e5,0,consent,interdependent,html-button-response,2117,0,2133,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-5c18a2e5,1,eligibility,interdependent,survey,2145,"{""freshman"":""Yes""}",4324,,4.0.0,stephens2012-final,,"{""freshman"":2167}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,0,consent,interdependent,html-button-response,1521,0,1523,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,1,eligibility,interdependent,survey,2736,"{""freshman"":""Yes""}",4279,,4.0.0,stephens2012-final,,"{""freshman"":2745}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,2,letter,interdependent,html-button-response,48171,0,52453,,2.1.0,stephens2012-final,,,,,interdependent,reveal,"[0,1149,2009,2759,4642,5596,6379,8221,9159,10075,10831,11598]",12,48171,1,45000,11598,36573,,,,,,,,,,,,,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,3,cover_story,interdependent,instructions,1230,,53686,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":1230}]",,,,,,,,,,,,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,4,anagram_instructions,interdependent,instructions,3344,,57032,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":3344}]",,,,,,,,,,,,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,5,anagram,interdependent,anagram,171193,virus,228227,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,428806,virus,RSUIV,virus,84,1,0,0,false,false,true,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,6,anagram,interdependent,anagram,81506,,309735,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,347299,album,LMUBA,album,120,1,1,0,false,true,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,7,anagram,interdependent,anagram,37534,,347271,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,309763,entry,RTYNE,entry,91,1,2,0,false,true,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,8,anagram,interdependent,anagram,54353,,401626,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,255408,cabin,BNIAC,cabin,62,1,3,0,false,true,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,9,anagram,interdependent,anagram,7604,pilot,409233,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,247800,pilot,OLPTI,pilot,74,1,4,0,false,false,true,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,10,anagram,interdependent,anagram,27850,,437085,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,219949,opera,REPAO,opera,98,1,5,0,false,true,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,11,anagram,interdependent,anagram,23268,glove,460356,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,196678,glove,OGELV,glove,27,1,6,0,false,false,true,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,12,anagram,interdependent,anagram,50755,briot,511113,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,145921,orbit,RTIOB,orbit,124,1,7,0,false,false,false,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,13,anagram,interdependent,anagram,18641,knife,529755,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,127278,knife,IENKF,knife,112,1,8,0,false,false,true,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,14,anagram,interdependent,anagram,20260,petom,550016,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,107017,tempo,EOPTM,tempo,110,1,9,0,false,true,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,15,anagram,interdependent,anagram,41636,,591654,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,65380,lyric,IRLCY,lyric,85,1,10,0,false,true,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,16,anagram,interdependent,anagram,2660,honey,594315,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,62719,honey,YNOHE,honey,30,1,11,0,false,false,true,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,17,anagram,interdependent,anagram,15041,doubt,609357,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,47676,doubt,OBDTU,doubt,47,1,12,0,false,false,true,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,18,anagram,interdependent,anagram,16853,paron,626212,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,30822,apron,RNPAO,apron,149,1,13,0,false,false,false,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,19,anagram,interdependent,anagram,30677,,656891,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,143,lunch,NHULC,lunch,23,1,14,0,false,true,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,20,anagram,interdependent,anagram,142,,657035,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,timeout,0,fruit,IUFTR,fruit,75,1,15,0,true,false,,,,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,21,anagram_end,interdependent,html-button-response,1001,0,658039,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""time"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,6,time,,,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,22,manipulation_check,interdependent,survey,97372,"{""mc_individually_motivated"":1,""mc_work_together"":6}",755445,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":3216,""mc_work_together"":94168}",,,,,,,,,,,,,,,,,,,,,,,,,6,,1,6,,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,23,demographics,interdependent,survey,29234,"{""parent1_education"":""bachelors"",""parent2_education"":""bachelors"",""household_income"":8,""age"":18,""gender"":""Woman"",""sex"":""Female"",""race"":[""white"",""latino""],""hs_gpa"":4}",784706,,4.0.0,stephens2012-final,,"{""parent1_education"":7954,""parent2_education"":2531,""household_income"":2822,""age"":3097,""gender"":2364,""sex"":2402,""race"":3841,""hs_gpa"":4230}",,,,,,,,,,,,,,,,,,,,,,,,,6,,,,false,18,4,false
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,24,final_questions,interdependent,survey,14079,"{""outside_help"":""No""}",798802,,4.0.0,stephens2012-final,,"{""outside_help"":14086}",,,,,,,,,,,,,,,,,,,,,,,,,6,,,,false,,,
+fV7go4YqLpbityBZ9ZzoUfU4Jos2-ee6d0cd0,25,debrief,interdependent,html-button-response,2207,0,801011,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,false,,,
 hXU87v182eMNUlhXMkORHjKE5zv1-42c80411,0,consent,independent,html-button-response,6666193,0,8747118,"
       <div class=""consent"">
         <h2>Consent</h2>
@@ -1003,6 +1727,115 @@ tp0cFceCaEeTyYA935Fhrn5L9o33-e9390a14,0,consent,independent,html-button-response
         information about you.</p>
       </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 tp0cFceCaEeTyYA935Fhrn5L9o33-e9390a14,1,eligibility,independent,survey,1773,"{""freshman"":""Yes""}",3190,,4.0.0,stephens2012-final,,"{""freshman"":1785}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,0,consent,independent,html-button-response,5133,0,5144,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,1,eligibility,independent,survey,1764,"{""freshman"":""Yes""}",6934,,4.0.0,stephens2012-final,,"{""freshman"":1775}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,2,letter,independent,html-button-response,245123,0,252059,,2.1.0,stephens2012-final,,,,,independent,reveal,"[0,3365,5031,7698,9432,14348,20565,34481,135832,136698,137281,137997]",12,245123,1,45000,137997,107126,,,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,3,cover_story,independent,instructions,4814,,256875,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":4814}]",,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,4,anagram_instructions,independent,instructions,105298,,362175,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":105298}]",,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,5,anagram,independent,anagram,30198,,392375,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,569800,pilot,OLPTI,pilot,74,1,0,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,6,anagram,independent,anagram,13322,tulip,405699,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,556476,tulip,ITPLU,tulip,98,1,1,0,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,7,anagram,independent,anagram,4846,honey,410547,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,551628,honey,YNOHE,honey,30,1,2,0,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,8,anagram,independent,anagram,31459,cleun,442009,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,520167,uncle,LCNEU,uncle,91,1,3,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,9,anagram,independent,anagram,28282,risp,470292,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,491883,visor,RSIVO,visor,97,1,4,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,10,anagram,independent,anagram,9043,cirly,479337,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,482839,lyric,IRLCY,lyric,85,1,5,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,11,anagram,independent,anagram,32203,dor,511542,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,450634,world,DLWRO,world,2,1,6,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,12,anagram,independent,anagram,34731,,546275,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,415901,entry,RTYNE,entry,91,1,7,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,13,anagram,independent,anagram,10982,,557258,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,404917,knife,IENKF,knife,112,1,8,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,14,anagram,independent,anagram,11615,,568875,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,393301,glove,OGELV,glove,27,1,9,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,15,anagram,independent,anagram,15977,doubt,584853,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,377322,doubt,OBDTU,doubt,47,1,10,0,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,16,anagram,independent,anagram,8270,,593125,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,369050,virus,RSUIV,virus,84,1,11,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,17,anagram,independent,anagram,6712,lunch,599839,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,362337,lunch,NHULC,lunch,23,1,12,0,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,18,anagram,independent,anagram,5551,,605391,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,356784,fruit,IUFTR,fruit,75,1,13,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,19,anagram,independent,anagram,46236,bulma,651629,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,310547,album,LMUBA,album,120,1,14,2,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,20,anagram,independent,anagram,18414,mopet,670044,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,292131,tempo,EOPTM,tempo,110,1,15,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,21,anagram,independent,anagram,12995,,683041,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,279134,cabin,BNIAC,cabin,62,1,16,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,22,anagram,independent,anagram,12182,,695224,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,266951,orbit,RTIOB,orbit,124,1,17,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,23,anagram,independent,anagram,8814,,704040,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,258136,apron,RNPAO,apron,149,1,18,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,24,anagram,independent,anagram,3716,,707757,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,254418,opera,REPAO,opera,98,1,19,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,25,anagram,independent,anagram,4932,,712691,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,249484,pilot,OLPTI,pilot,74,2,20,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,26,anagram,independent,anagram,5849,,718541,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,243634,uncle,LCNEU,uncle,91,2,21,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,27,anagram,independent,anagram,21531,visor,740073,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,222102,visor,RSIVO,visor,97,2,22,1,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,28,anagram,independent,anagram,34226,world,774301,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,187874,world,DLWRO,world,2,2,23,1,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,29,anagram,independent,anagram,18223,,792525,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,169650,entry,RTYNE,entry,91,2,24,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,30,anagram,independent,anagram,26023,finke,818549,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,143626,knife,IENKF,knife,112,2,25,1,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,31,anagram,independent,anagram,33943,glove,852494,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,109682,glove,OGELV,glove,27,2,26,1,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,32,anagram,independent,anagram,28112,,880607,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,81569,virus,RSUIV,virus,84,2,27,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,33,anagram,independent,anagram,36797,fruit,917405,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,44770,fruit,IUFTR,fruit,75,2,28,1,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,34,anagram,independent,anagram,37832,binac,955239,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,6937,cabin,BNIAC,cabin,62,2,29,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,35,anagram,independent,anagram,4483,,959723,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,skip,2452,orbit,RTIOB,orbit,124,2,30,0,false,true,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,36,anagram,independent,anagram,2453,,962178,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,timeout,0,apron,RNPAO,apron,149,2,31,0,true,false,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,37,anagram_end,independent,html-button-response,2041,0,964222,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""time"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,8,time,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,38,manipulation_check,independent,survey,8542,"{""mc_individually_motivated"":7,""mc_work_together"":7}",972795,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":5838,""mc_work_together"":2715}",,,,,,,,,,,,,,,,,,,,,,,,,8,,7,7,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,39,demographics,independent,survey,25044,"{""parent1_education"":""bachelors"",""parent2_education"":""bachelors"",""household_income"":8,""age"":19,""gender"":""Woman"",""sex"":""Female"",""race"":[""latino""],""hs_gpa"":3.74}",997860,,4.0.0,stephens2012-final,,"{""parent1_education"":3915,""parent2_education"":5633,""household_income"":1949,""age"":3301,""gender"":1967,""sex"":1832,""race"":2001,""hs_gpa"":4450}",,,,,,,,,,,,,,,,,,,,,,,,,8,,,,false,19,3.74,false
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,40,final_questions,independent,survey,6151,"{""outside_help"":""No""}",1004026,,4.0.0,stephens2012-final,,"{""outside_help"":6157}",,,,,,,,,,,,,,,,,,,,,,,,,8,,,,false,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-042deeb5,41,debrief,independent,html-button-response,1712,0,1005739,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,false,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6c2d6a93,0,consent,interdependent,html-button-response,19959,0,19964,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6c2d6a93,1,eligibility,interdependent,survey,1815,"{""freshman"":""Yes""}",21804,,4.0.0,stephens2012-final,,"{""freshman"":1826}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,0,consent,independent,html-button-response,4500,0,4508,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,stephens2012-final,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,1,eligibility,independent,survey,1935,"{""freshman"":""Yes""}",6481,,4.0.0,stephens2012-final,,"{""freshman"":1948}",Yes,true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,2,letter,independent,html-button-response,60357,0,66840,,2.1.0,stephens2012-final,,,,,independent,reveal,"[0,3644,4544,5027,6127,7010,7644,8311,8860,9577,10177,10794]",12,60357,1,45000,10794,49563,,,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,3,cover_story,independent,instructions,2997,,69839,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":2997}]",,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,4,anagram_instructions,independent,instructions,116649,,186488,,2.1.0,stephens2012-final,,,,,,,,,,,,,,"[{""page_index"":0,""viewing_time"":116649}]",,,,,,,,,,,,,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,5,anagram,independent,anagram,6432,lunch,192922,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,593567,lunch,NHULC,lunch,23,1,0,0,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,6,anagram,independent,anagram,32091,wordl,225016,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,561474,world,DLWRO,world,2,1,1,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,7,anagram,independent,anagram,16888,rift,241904,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,544585,fruit,IUFTR,fruit,75,1,2,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,8,anagram,independent,anagram,24151,banic,266057,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,520433,cabin,BNIAC,cabin,62,1,3,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,9,anagram,independent,anagram,10582,fine,276641,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,509849,knife,IENKF,knife,112,1,4,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,10,anagram,independent,anagram,10583,love,287225,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,499264,glove,OGELV,glove,27,1,5,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,11,anagram,independent,anagram,5229,bout,292455,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,494034,doubt,OBDTU,doubt,47,1,6,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,12,anagram,independent,anagram,7324,panor,299782,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,486708,apron,RNPAO,apron,149,1,7,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,13,anagram,independent,anagram,10524,lunce,310307,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,476183,uncle,LCNEU,uncle,91,1,8,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,14,anagram,independent,anagram,25426,tolip,335735,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,450755,pilot,OLPTI,pilot,74,1,9,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,15,anagram,independent,anagram,18941,rivos,354677,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,431813,visor,RSIVO,visor,97,1,10,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,16,anagram,independent,anagram,14083,meto,368761,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,417728,tempo,EOPTM,tempo,110,1,11,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,17,anagram,independent,anagram,10209,rot,378971,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,407518,orbit,RTIOB,orbit,124,1,12,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,18,anagram,independent,anagram,23462,entry,402435,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,384055,entry,RTYNE,entry,91,1,13,1,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,19,anagram,independent,anagram,34773,balm,437209,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,349280,album,LMUBA,album,120,1,14,1,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,20,anagram,independent,anagram,11722,reap,448932,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,337557,opera,REPAO,opera,98,1,15,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,21,anagram,independent,anagram,15926,honey,464860,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,321629,honey,YNOHE,honey,30,1,16,1,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,22,anagram,independent,anagram,10129,tulip,474991,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,311499,tulip,ITPLU,tulip,98,1,17,0,false,false,true,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,23,anagram,independent,anagram,22205,cirly,497197,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,289292,lyric,IRLCY,lyric,85,1,18,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,24,anagram,independent,anagram,27054,suriv,524252,,1.0.0,stephens2012-final,,,,,,,,,,,,,,,submit,262237,virus,RSUIV,virus,84,1,19,0,false,false,false,,,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,25,anagram_end,independent,html-button-response,1532,0,525787,"<div class=""task-instructions"" id=""anagram-end"" data-reason=""finished"">
+        <p>Thank you. Please press Continue for the next part of the study.</p></div>",2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,4,finished,,,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,26,manipulation_check,independent,survey,9943,"{""mc_individually_motivated"":7,""mc_work_together"":7}",535760,,4.0.0,stephens2012-final,,"{""mc_individually_motivated"":5856,""mc_work_together"":4098}",,,,,,,,,,,,,,,,,,,,,,,,,4,,7,7,,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,27,demographics,independent,survey,40811,"{""parent1_education"":""bachelors"",""parent2_education"":""bachelors"",""household_income"":8,""age"":19,""gender"":""Woman"",""sex"":""Female"",""race"":[""white"",""latino""],""hs_gpa"":3.76}",576592,,4.0.0,stephens2012-final,,"{""parent1_education"":5250,""parent2_education"":3383,""household_income"":4600,""age"":3264,""gender"":2269,""sex"":2467,""race"":6586,""hs_gpa"":12997}",,,,,,,,,,,,,,,,,,,,,,,,,4,,,,false,19,3.76,false
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,28,final_questions,independent,survey,4704,"{""outside_help"":""No""}",581308,,4.0.0,stephens2012-final,,"{""outside_help"":4708}",,,,,,,,,,,,,,,,,,,,,,,,,4,,,,false,,,
+vhia3I4vN8NQhjZinwJiZcLNe3H3-6efaad3c,29,debrief,independent,html-button-response,24328,0,605637,,2.1.0,stephens2012-final,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,false,,,
 x5Nw5PiIOScWrnIBNV0OngUivbs1-65519942,0,consent,independent,html-button-response,13987,0,14009,"
       <div class=""consent"">
         <h2>Consent</h2>
