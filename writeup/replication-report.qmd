@@ -1115,7 +1115,7 @@ The Phase 2 cell sizes are relatively balanced.
 
 ### Deviations from the preregistered plan
 
-Six additional analyses were included: (1) a screening-retry sensitivity analysis, (2) ANCOVA examining Social Class x Welcome Letter Condition x Retry interaction, (3) demographic characteristic comparison across phases, (4) ANCOVA with imbalanced covariates, and (5) comparison of mean anagrams completed across phases, and (6) whether differences in White/non-White coding impact the results. Furthermore, the final Phase 2 sample size was 80 (37 first-generation, 43 continuing-generation), instead of the planned 200 (100 first-generation, 100 continuing-generation). Details regarding recruitment challenges are discussed below. Finally, the preregistration did not list "not a freshman" as an exclusion criteria even though the Phase 2 analyses (as well as Phase 1 analyses) apply this rule. 
+Six additional analyses were included: (1) a screening-retry sensitivity analysis, (2) ANCOVA examining Social Class x Welcome Letter Condition x Retry interaction, (3) demographic characteristic comparison across phases, (4) ANCOVA with imbalanced covariates, (5) comparison of mean anagrams completed across phases, and (6) whether differences in White/non-White coding impact the results. Furthermore, the final Phase 2 sample size was 80 (37 first-generation, 43 continuing-generation), instead of the planned 200 (100 first-generation, 100 continuing-generation). Details regarding recruitment challenges are discussed below. Finally, the preregistration did not list "not a freshman" as an exclusion criteria even though the Phase 2 analyses (as well as Phase 1 analyses) apply this rule. 
 
 ## Results
 
@@ -1465,7 +1465,7 @@ Although Phase 2 key analyses were not significant, they were trending in the op
 
 Similarly, the effect may be different among older or non-traditional students. In comparison to the original study and Phase 1, Prolific participants tend to be older (mean age in original study = 18.2 vs. mean age in Phase 1 = 18.4 vs. mean age in Phase 2 = 25.6). Future replication work that uses the Prolific participant pool should inquire whether participants were first-time freshmen and the type of institution they attend (e.g., teaching-centered, research-centered), as these factors hold theoretical significance to the independent variable (cultural mismatch).  
 
-Phase 1's confidence interval included the original estimate, while Phase 2's confidence interval did not. This indicates that an effect as large as the original's is not well supported even by my best-powered data (Phase 2), though it cannot rule out the absence of an effect either. However, the limitations of my project's sample size limits my ability to conclude whether the original effect was replicable. Through this project, I am more cognizant of the importance of openly sharing all study materials, data set, and analysis codes (which were not made available by the original authors).
+Phase 1's confidence interval included the original estimate, while Phase 2's confidence interval did not. This indicates that an effect as large as the original's is not well supported even by my best-powered data (Phase 2), though it cannot rule out the absence of an effect either. Through this project, I am more cognizant of the importance of openly sharing all study materials, data set, and analysis codes (which were not made available by the original study authors).
 
 # Data and code availability
 
