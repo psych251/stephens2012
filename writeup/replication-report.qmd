@@ -255,14 +255,6 @@ read_phase <- function(id) {
                                                          as.logical(race_white_only)))),
            anagrams_solved = as.numeric(anagrams_solved))
 
-  # Screener retry (not preregistered; reported, never used as an exclusion rule here): a
-  # session whose browser (anonymous uid) had an earlier session that answered "No" to "Are
-  # you a freshman?". Used only by the Phase 2 sensitivity analysis.
-  d <- d |>
-    group_by(uid) |>
-    mutate(screener_retry = map_lgl(started_at, \(t) any(eligible %in% FALSE & started_at < t))) |>
-    ungroup()
-
   rules <- list(
     "Started"                          = rep(TRUE, nrow(d)),
     "Consented"                        = d$participant_id %in% consented,
@@ -1060,6 +1052,54 @@ Participants are white if they selected "White" to the question "What is your ra
 **Exclusions.** Participants will be excluded if they did not consent; they did not attempt any anagrams; they did not complete the study; they did not report their race/ethnicity; they did not report high school GPA; or their social class is not classifiable (i.e., answering "Don't know" for one parent's highest level of education and "Not Applicable" for the other parent's or answering "Don't know" to both parents' highest level of education).
 
 
+## Methods addendum (post data collection)
+
+### Actual sample
+
+```{r}
+#| label: phase2-funnel
+#| eval: !expr have_phase2
+steps2 <- names(phase2$passed)
+map2_dfr(phase2$passed, steps2, ~ phase2$d[.x, ] |>
+           mutate(condition = fct_na_value_to_level(condition, "no letter (left before assignment)")) |>
+           count(condition, .drop = FALSE) |> mutate(Step = .y)) |>
+  pivot_wider(names_from = condition, values_from = n, values_fill = 0) |>
+  mutate(Total = rowSums(across(-Step)), Step = factor(Step, levels = steps2)) |>
+  arrange(Step) |>
+  relocate(Step) |>
+  knitr::kable(caption = "Phase 2: participants remaining after each step, by letter condition; steps apply in order.")
+```
+
+```{r}
+#| label: phase2-demographics
+#| eval: !expr have_phase2
+if (nrow(phase2$keep) > 0) {
+  phase2$keep |>
+    group_by(`Social class` = social_class) |>
+    summarise(N = n(),
+              `Mean age` = round(mean(age, na.rm = TRUE), 1),
+              `% women` = round(100 * mean(gender %in% "Woman")),
+              `% White` = round(100 * mean(race_white, na.rm = TRUE)),
+              `Mean HS GPA` = round(mean(hs_gpa, na.rm = TRUE), 2),
+              `Mean income (1–8)` = round(mean(household_income, na.rm = TRUE), 1),
+              .groups = "drop") |>
+    mutate(across(where(is.numeric), ~ replace(.x, is.nan(.x), NA))) |>
+    knitr::kable(caption = "Phase 2 analysed sample by social class. Income uses the original's 8-point scale (p. 1190), on which the original's first-generation students averaged 4.7 and continuing-generation students 6.6.")
+}
+```
+
+```{r}
+#| label: phase2-cell-sizes
+#| eval: !expr have_phase2
+if (nrow(phase2$keep) > 0) {
+  count(phase2$keep, `Social class` = social_class, condition, .drop = FALSE) |>
+    pivot_wider(names_from = condition, values_from = n, values_fill = 0) |>
+    knitr::kable(caption = "Phase 2 cell sizes in the analysed sample.")
+}
+```
+
+### Deviations from the preregistered plan
+
 ## Results
 
 ```{r}
@@ -1140,11 +1180,18 @@ if (!is.null(fu2) && nrow(fu2) > 0) {
 # participants answered "No" to "Are you a freshman?", reloaded the page and answered "Yes".
 # Their second session passes the preregistered inclusion criterion, so the confirmatory test
 # keeps them; this table also reports the key test without them. Identified by the anonymous
-# browser uid (screener_retry, in read_phase), so no Prolific ids are needed.
-retry_n <- sum(phase2$keep$screener_retry)
+# browser uid, so no Prolific ids are needed: a session is a screener retry if the same uid
+# had an earlier session that answered "No" (eligible = FALSE).
+retry_flags <- phase2$d |>
+  group_by(uid) |>
+  mutate(screener_retry = map_lgl(started_at, \(t) any(eligible %in% FALSE & started_at < t))) |>
+  ungroup() |>
+  select(participant_id, screener_retry)
+keep2_retry <- left_join(phase2$keep, retry_flags, by = "participant_id")
+retry_n <- sum(keep2_retry$screener_retry)
 sens <- compact(list(
   "As preregistered (screener retries kept)" = res2,
-  "Screener retries excluded"                = fit_ancova(filter(phase2$keep, !screener_retry))
+  "Screener retries excluded"                = fit_ancova(filter(keep2_retry, !screener_retry))
 ))
 if (length(sens) > 0) {
   imap_dfr(sens, ~ tibble(Analysis = .y, N = .x$N,
@@ -1227,6 +1274,121 @@ if (n_distinct(pooled$phase) == 2 && nrow(pooled_cells) == 4 && all(pooled_cells
 }
 ```
 
+```{r}
+#| label: exploratory-demographics
+# Exploratory: demographics of the analysed samples beside the original's (Study 3,
+# Participants, pp. 1189-1190). The original reports age and gender for the whole sample, race
+# and household income separately for first-gen (n = 42) and continuing-gen (n = 46) students,
+# and no SD for age and no GPA. Its overall race percentages here are the per-class percentages
+# weighted by those ns. Our race question allowed several answers, so a participant can count
+# in more than one race row; "Other or not reported" is Pacific Islander, Other, or declined.
+orig_race <- function(fg, cg) sprintf("%.0f%%", (fg * 42 + cg * 46) / 88)
+demo_original <- c("88", "42 / 46", "18.2 (–)", "57%", "–", "4.7 (1.2)", "6.6 (1.4)",
+                   orig_race(14, 53), orig_race(43, 15), orig_race(26, 13), orig_race(2, 2),
+                   orig_race(7, 0), orig_race(7, 17))
+pct <- function(x) sprintf("%.0f%%", 100 * mean(x))
+msd <- function(x) if (all(is.na(x))) "–" else
+  sprintf("%.1f (%.1f)", mean(x, na.rm = TRUE), sd(x, na.rm = TRUE))
+has_race <- function(race, r) str_detect(coalesce(race, ""), paste0("(^|;)", r, "(;|$)"))
+demo_col <- function(k) {
+  if (is.null(k) || nrow(k) == 0) return(rep("–", 13))
+  fg <- k$social_class == "first-gen"
+  c(nrow(k), sprintf("%d / %d", sum(fg), sum(!fg)), msd(k$age), pct(k$sex %in% "Female"),
+    msd(k$hs_gpa), msd(k$household_income[fg]), msd(k$household_income[!fg]),
+    pct(has_race(k$race, "white")), pct(has_race(k$race, "asian")),
+    pct(has_race(k$race, "latino")), pct(has_race(k$race, "black")),
+    pct(has_race(k$race, "american_indian")),
+    pct(has_race(k$race, "pacific_islander") | has_race(k$race, "other") | is.na(k$race) | k$race_declined))
+}
+tibble(Characteristic = c("N", "First-gen / continuing-gen", "Age, M (SD)", "Female",
+                          "High school GPA, M (SD)", "Household income, first-gen, M (SD)",
+                          "Household income, continuing-gen, M (SD)", "White", "Asian or Asian American",
+                          "Latino/a/x or Hispanic", "Black or African American",
+                          "American Indian or Alaska Native", "Other or not reported"),
+       Original = demo_original,
+       `Phase 1` = demo_col(if (have_data) phase1$keep),
+       `Phase 2` = demo_col(if (have_phase2) phase2$keep)) |>
+  knitr::kable(caption = "Exploratory: demographic characteristics of the original sample (Stephens et al., 2012, Study 3) and the analysed Phase 1 and Phase 2 samples. Household income is on the original's 8-point scale (1 = under $10,000; 8 = over $200,000). Original race percentages are computed from its per-class percentages; participants in Phases 1 and 2 could select more than one race.")
+```
+
+```{r}
+#| label: phase2-balance-covariates
+#| eval: !expr have_phase2
+# Exploratory: the Phase 2 key test with the demographic covariates that are imbalanced. Each
+# candidate (age, female, White vs not, high school GPA, household income; parent education
+# is left out because it defines social class) is compared between social classes and between
+# letters: Welch t test for a continuous characteristic, Fisher's exact test for a binary one.
+# A candidate with p < .05 in either comparison is a covariate in the refitted ANCOVA, which
+# uses participants with all selected covariates reported.
+k2 <- phase2$keep |> mutate(female = if_else(is.na(sex), NA_real_, as.numeric(sex == "Female")))
+candidates <- c(Age = "age", Female = "female", `White (vs not)` = "race_white",
+                `High school GPA` = "hs_gpa", `Household income` = "household_income")
+describe <- function(x, binary) if (binary) sprintf("%.0f%%", 100 * mean(x, na.rm = TRUE)) else
+  sprintf("%.2f (%.2f)", mean(x, na.rm = TRUE), sd(x, na.rm = TRUE))
+compare <- function(x, g, binary) {
+  ok <- !is.na(x)
+  if (n_distinct(x[ok]) < 2 || n_distinct(g[ok]) < 2) return(NA_real_)
+  if (binary) fisher.test(table(x[ok], g[ok]))$p.value else t.test(x[ok] ~ g[ok])$p.value
+}
+balance <- imap_dfr(candidates, function(v, label) {
+  x <- k2[[v]]; binary <- all(x %in% c(0, 1, NA))
+  fg <- k2$social_class == "first-gen"; ind <- k2$condition == "independent"
+  tibble(Characteristic = label, variable = v,
+         `First-gen` = describe(x[fg], binary), `Continuing-gen` = describe(x[!fg], binary),
+         p_class = compare(x, k2$social_class, binary),
+         Independent = describe(x[ind], binary), Interdependent = describe(x[!ind], binary),
+         p_letter = compare(x, k2$condition, binary))
+}) |> mutate(Selected = coalesce(p_class < .05, FALSE) | coalesce(p_letter < .05, FALSE))
+balance |>
+  transmute(Characteristic, `First-gen`, `Continuing-gen`, `p (social class)` = sprintf("%.3f", p_class),
+            Independent, Interdependent, `p (letter)` = sprintf("%.3f", p_letter),
+            Covariate = if_else(Selected, "Yes", "No")) |>
+  knitr::kable(caption = "Exploratory: Phase 2 demographic balance between social classes and between letters. Values are M (SD), or % for female and White. p values are Welch t tests (continuous) or Fisher's exact tests (binary). A characteristic with p < .05 in either comparison is used as a covariate in the next table.")
+
+selected <- balance$variable[balance$Selected]
+k2_sel <- drop_na(k2, all_of(selected))
+# The same model as fit_ancova() (-1/2 and +1/2 coding, Type III tests), with the selected
+# covariates in place of race and GPA.
+fit_with <- function(dd, covs) {
+  dd <- dd |> mutate(class_c = if_else(social_class == "first-gen", 0.5, -0.5),
+                     cond_c  = if_else(condition == "interdependent", 0.5, -0.5))
+  if (nrow(count(dd, class_c, cond_c)) < 4) return(NULL)
+  m <- lm(reformulate(c("class_c * cond_c", covs), response = "anagrams_solved"), data = dd)
+  a <- car::Anova(m, type = 3); term <- "class_c:cond_c"
+  list(N = nrow(dd), df2 = a["Residuals", "Df"], F = a[term, "F value"], p = a[term, "Pr(>F)"],
+       eta_p2 = a[term, "F value"] / (a[term, "F value"] + a["Residuals", "Df"]),
+       estimate = unname(coef(m)[term]), ci_low = confint(m)[term, 1], ci_high = confint(m)[term, 2])
+}
+res2_sel <- fit_with(k2_sel, selected)
+cov_label <- function(v) if (length(v) == 0) "None" else paste(names(candidates)[match(v, candidates)], collapse = ", ")
+alt <- compact(list(
+  list(name = "As preregistered", covs = "White (vs not), High school GPA", r = res2),
+  if (!is.null(res2_sel)) list(name = "Imbalanced demographics only", covs = cov_label(selected), r = res2_sel)))
+map_dfr(alt, ~ tibble(Analysis = .x$name, Covariates = .x$covs, N = .x$r$N,
+                      `Difference of differences [95% CI]` = sprintf("%.1f [%.1f, %.1f]", .x$r$estimate, .x$r$ci_low, .x$r$ci_high),
+                      `F` = sprintf("F(1, %d) = %.2f", .x$r$df2, .x$r$F), p = sprintf("%.3f", .x$r$p),
+                      `Partial η²` = sprintf("%.3f", .x$r$eta_p2))) |>
+  knitr::kable(caption = "Exploratory: the Phase 2 key test (Social Class × Letter interaction) with the preregistered covariates and with only the demographic characteristics that differed between social classes or letters (previous table) as covariates.")
+```
+
+```{r}
+#| label: phase-anagram-comparison
+#| eval: !expr have_data && have_phase2
+# Exploratory: did the number of anagrams solved differ between the phases? Welch t test on the
+# analysed samples, with Cohen's d (pooled SD). The phases differ in sample, anagram set (mean
+# Gilhooly BR 80 vs 102) and time limit (10 vs 5 minutes), so a difference cannot be put down
+# to any one of them.
+a1 <- phase1$keep$anagrams_solved; a2 <- phase2$keep$anagrams_solved
+tt <- t.test(a1, a2)
+sd_pooled <- sqrt(((length(a1) - 1) * var(a1) + (length(a2) - 1) * var(a2)) / (length(a1) + length(a2) - 2))
+tibble(Phase = c("Phase 1", "Phase 2"), N = c(length(a1), length(a2)),
+       `M (SD)` = c(sprintf("%.2f (%.2f)", mean(a1), sd(a1)), sprintf("%.2f (%.2f)", mean(a2), sd(a2))),
+       `Solved all 20` = c(sum(a1 == 20), sum(a2 == 20))) |>
+  knitr::kable(caption = sprintf("Exploratory: anagrams solved (of 20) in the analysed samples. Phase 1 vs Phase 2: Welch t(%.1f) = %.2f, p = %.3f, difference %.2f [%.2f, %.2f], Cohen's d = %.2f.",
+                                 tt$parameter, tt$statistic, tt$p.value, mean(a1) - mean(a2),
+                                 tt$conf.int[1], tt$conf.int[2], (mean(a1) - mean(a2)) / sd_pooled))
+```
+
 ## Discussion
 
 ::: {.callout-tip icon="false"}
@@ -1238,6 +1400,18 @@ expected? For a rescue, did addressing the plausible reasons recover the
 effect? For a scientific extension, what does the new condition show?
 End with what the two phases together say about the original finding.
 :::
+
+I initiated Phase 1 and Phase 2 data collection on October 30, 2026, and November 23, 2026, respectively.  Despite the extended timeline for data collection, I did not reach my target sample size of 224 and 200 for Phase 1 and Phase 2, respectively. For Phase 1, recruitment was difficult because I only had access to a limited number of eligible participants via the Psych 1 study pool. Although I had entertained the idea of recruiting via other channels, such as through flyers and emails, the limitations of the class IRB prevented me from moving forward with this approach. This contrasts the approach taken by the original authors, who recruited more broadly to the general first-year undergraduate population. For Phase 2, I had expected that recruitment would be easier because of the availability of a larger participant pool. However, recruitment proved to be slow because although Prolific provided the eligibility filter of whether participants were currently enrolled in college or university, I could not automatically filter for participants who were first-year students. Therefore, this produced an inflated estimate of available participants, which overestimated the feasibility to collect data rapidly. The Prolific pool may have similarly suffered from a limited number of first-year undergraduate students. Future replication work should take into account the length of time required to recruit the appropriate number of participants, as well as consider broadening recruitment channels (e.g., posting flyers at the campus first-generation student office).  
+
+As expected, Phase 2 results had greater precision (a smaller confidence interval) in comparison to Phase 1 due to the increased sample size. Additionally, the ceiling effect was reduced, and reflected a mean solve rate comparable to the original study, due to the increased difficulty in anagrams and reduced task time limit. 
+
+Contrary to expectations, although Phase 2 results were not significant, they were trending in the opposite direction of the original effect. Several possible explanations: (1) this reflects noise, (2) fidelity issues with Prolific participants - non-first year students may have taken part in the study, effect may be different among older or non-traditional students. Significant differences in participant demographics between Phase 1 and Phase 2. Phase 1 demographics reflect original study's demographics. 
+Rule out manipulation check issue because the independent manipulation 
+
+There were key demographic differences between Phase 1 and Phase 2 participants. Prolific participants tend to be older, come from less wealthy households, and consist of a more diverse racial-ethnic composition. One question I did not ask was whether Prolific participants were first-time freshmen. 
+
+ deviates from the original study's recruitment method,  the limited pool of participants  
+
 
 # Data and code availability
 
