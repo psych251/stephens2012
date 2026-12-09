@@ -1,7 +1,7 @@
 ---
 title: "Replication of Study 3 of Stephens et al. (2012, *Journal of Personality and Social Psychology*)"
 author: "Gabrielle Halim (halimg@stanford.edu)"
-date: Saturday, October 24, 2026
+date: Wednesday, December 9, 2026
 date-format: long
 format:
   html:
@@ -143,7 +143,7 @@ original_dod_se <- sqrt(sum(original$se^2))
 |------------------------|------------------------|------------------------|
 | *Claude (Opus 5.5)* | *Provided explanations to the code originally provided in this document (e.g., power analysis, key statistics); wrote experiment and analysis code; developed experiment materials; reviewed comments; Figure and Table styling* | *Manually verified each line of code and other output with original materials; asked Claude to clarify components that were confusing; Made subsequent edits and revisions* |
 | *Claude (Opus 5.5)* | *Exported the final data and counted completers and exclusions; compared anagram solve rates with the pilots; matched SONA sign-up times to sessions for granting credit; identified the post-stop-date session and the two sessions from one computer* | *Manually verified with original exported dataset; asked Claude to clarify unclear components* |
-| *Claude (Opus 5.5)* | *Rebuilt the Phase 2 anagram set and task settings; Wrote experiment and analysis code; Adversarial review* | *Manually verified each word replaced; Made subsequent edits and revisions* |
+| *Claude (Opus 5.5)* | *Rebuilt the Phase 2 anagram set and task settings; Wrote experiment and analysis code; Adversarial review across both phases* | *Manually verified each word replaced; Made subsequent edits and revisions* |
 
 I wrote all of the text in this report myself. AI tools were not used to
 write, rewrite or paraphrase it, and were not used to generate, alter,
@@ -736,7 +736,7 @@ if (nrow(keep) > 0) {
 
 #### Deviations from the preregistered plan
 
-Instead of data collection stopping at 11/02/26, data collection will continue via the Psych 1 study pool until the final report is due. 
+Instead of stopping data collection on 11/02/26, data collection continued via the Psych 1 study pool until 12/07/26. Furthermore, I added the following analyses: (1) analysis of the key test without any covariates, (2) analysis of only the first browser session, and (3) whether differences in White/non-White covariate coding impact the results.   
 
 ## Results
 
@@ -852,8 +852,6 @@ cat("*Note.* Original values are the adjusted means from Stephens et al. (2012, 
     }, "\n", sep = "")
 ```
 
-### Exploratory analyses
-
 ```{r}
 #| label: manipulation-check
 #| eval: !expr have_data
@@ -867,6 +865,8 @@ if (!is.null(tab_mc) && nrow(tab_mc) > 0) {
 }
 ```
 
+### Exploratory analyses
+
 ```{r}
 #| label: robustness
 #| eval: !expr have_data
@@ -875,21 +875,29 @@ if (!is.null(tab_mc) && nrow(tab_mc) > 0) {
 # person's covariate-adjusted score, so adjustment can change its sign. (b) One session per
 # browser: a browser (anonymous uid) that completed the study more than once keeps only its
 # first analysed session, since a later run has already seen the letter and the anagrams.
+# (c) Race coded White only: the preregistration counts anyone who selected White (alone or with
+# another group) as White; the original says only "White/non-White", so this row codes a
+# participant as White only if White was their sole answer.
 first_per_browser <- keep |> arrange(started_at) |> distinct(uid, .keep_all = TRUE)
+white_only <- function(k) mutate(k, race_white = as.numeric(race %in% "white"))
+multi_white <- function(k) sum(k$race_white == 1 & !(k$race %in% "white"))
 robust <- list(
   "Confirmatory (as preregistered)"   = res1,
   "No covariates (unadjusted)"        = fit_ancova(keep, adjust = FALSE),
-  "First session per browser only"    = fit_ancova(first_per_browser)
+  "First session per browser only"    = fit_ancova(first_per_browser),
+  "Race coded White only"             = fit_ancova(white_only(keep))
 )
 robust <- compact(robust)
 if (length(robust) > 0) {
   imap_dfr(robust, ~ tibble(Analysis = .y, N = .x$N,
                             `Difference of differences [95% CI]` = sprintf("%.1f [%.1f, %.1f]", .x$estimate, .x$ci_low, .x$ci_high),
                             `F` = sprintf("F(1, %d) = %.2f", .x$df2, .x$F), p = sprintf("%.3f", .x$p))) |>
-    knitr::kable(caption = sprintf("Exploratory: robustness of the key estimate (anagrams). %d browser(s) contributed more than one analysed session.",
-                                   sum(count(keep, uid)$n > 1)))
+    knitr::kable(caption = sprintf("Exploratory: robustness of the key estimate (anagrams). %d browser(s) contributed more than one analysed session. In the last row, the %d participant(s) who selected White and another group are coded non-White.",
+                                   sum(count(keep, uid)$n > 1), multi_white(keep)))
 }
 ```
+
+The agent's audit of the code using the adversarial protocol review skill against the paper revealed no errors. However, the robustness table shows how the estimate changes depending on how "White-only" is coded. My preregistered rule counts anyone who selected White, including multiracial participants, as white. The original paper did not specify how they coded White/non-White. Six Phase 1 participants selected White and another racial group. Coding these folks as non-White changed the Phase 1 estimate.   
 
 ```{r}
 #| label: item-difficulty
@@ -951,11 +959,11 @@ if (nrow(errors) > 0) {
 
 ### Summary of replication attempt
 
-As of 11/07/26, only `r p1_txt$N` first-year students (`r p1_txt$n_fg` first-generation, `r p1_txt$n_cg` continuing-generation) have completed my study, which is below my target sample size of 224. Eighteen participants met the study criteria and were included in the analyses. The key analysis, a 2 x 2 ANCOVA, with race and high school GPA as covariates, was not significant, `r p1_txt$F`, p = `r p1_txt$p`, partial η² = `r p1_txt$eta`. The small effect size and lack of significance on the key test tells me that these findings failed to replicate the original findings. However, given the small sample, and the small unbalanced cells (e.g., first-generation x interdependent condition n = 1), these results may not be reliable. 
+As of 12/07/26, 34 first-year students (3 first-generation, 31 continuing-generation) completed my study, which is below my target sample size of 224. Thirty-three participants met the study criteria and were included in the analyses. The key analysis, a 2 x 2 ANCOVA, with race and high school GPA as covariates, was not significant, `r p1_txt$F`, p = `r p1_txt$p`, partial η² = `r p1_txt$eta`. The Phase 1 interval of [-12.4, 11.3] includes both 0 and 2.8 (original effect), which does not provide a clear conclusion on whether I failed to replicate the original findings or if the original effect was closer to 0. However, given the large interval, small sample, and unbalanced cells, these results may not be reliable. 
 
 ### Commentary
 
-The exploratory analyses suggest that the letters did not change how participants perceived the institution's norms. Participants assigned to the independent letter did not perceive the Stanford's cultural norms as more independent in comparison participants assigned to the interdependent letter. Similarly, participants assigned to the interdependent letter did not perceive Stanford's cultural norms are more interdependent in comparison to participants assigned to the independent letter. Possible explanations include the lack of engagement with the letter content, though certain online engagement features have been added to aid participant engagement (e.g., displaying one chunk of information at a time). Another possible explanation is a cohort effect. Since the original study was conducted more than a decade ago, the present (2026) institutional culture may have shifted towards greater appreciation of both interdependent and independent norms, which may weaken the letter's ability to induce a cultural match or mismatch. Finally, the ceiling effect in the anagram task may have masked variation between conditions. 
+Additional analyses suggest that the letters did not change how participants perceived the institution's norms. Participants assigned to the independent letter did not perceive the Stanford's cultural norms as more independent in comparison participants assigned to the interdependent letter. Similarly, participants assigned to the interdependent letter did not perceive Stanford's cultural norms are more interdependent in comparison to participants assigned to the independent letter. Possible explanations include the lack of engagement with the letter content, though certain online engagement features have been added to aid participant engagement (e.g., displaying one chunk of information at a time). Another possible explanation is a cohort effect. Since the original study was conducted more than a decade ago, the present (2026) institutional culture may have shifted towards greater appreciation of both interdependent and independent norms, which may weaken the letter's ability to induce a cultural match or mismatch. Finally, the ceiling effect in the anagram task may have masked variation between conditions. To illustrate, Phase 1 participants solved, on average, 10.8 anagrams out of 20, and 3 of the 33 participants solved all 20. 
 
 # Phase 2: Extension
 
@@ -1070,6 +1078,8 @@ map2_dfr(phase2$passed, steps2, ~ phase2$d[.x, ] |>
   knitr::kable(caption = "Phase 2: participants remaining after each step, by letter condition; steps apply in order.")
 ```
 
+Of 252 participants who started, 81 completed the study and 80 remain for analysis.
+
 ```{r}
 #| label: phase2-demographics
 #| eval: !expr have_phase2
@@ -1088,6 +1098,9 @@ if (nrow(phase2$keep) > 0) {
 }
 ```
 
+On average, Phase 2 first-generation students are more likely to identify as White (p = .038) and have lower income in comparison to continuing-generation students (p = .012). 
+
+
 ```{r}
 #| label: phase2-cell-sizes
 #| eval: !expr have_phase2
@@ -1098,7 +1111,11 @@ if (nrow(phase2$keep) > 0) {
 }
 ```
 
+The Phase 2 cell sizes are relatively balanced.
+
 ### Deviations from the preregistered plan
+
+Six additional analyses were included: (1) a screening-retry sensitivity analysis, (2) ANCOVA examining Social Class x Welcome Letter Condition x Retry interaction, (3) demographic characteristic comparison across phases, (4) ANCOVA with imbalanced covariates, and (5) comparison of mean anagrams completed across phases, and (6) whether differences in White/non-White coding impact the results. Furthermore, the final Phase 2 sample size was 80 (37 first-generation, 43 continuing-generation), instead of the planned 200 (100 first-generation, 100 continuing-generation). Details regarding recruitment challenges are discussed below. Finally, the preregistration did not list "not a freshman" as an exclusion criteria even though the Phase 2 analyses (as well as Phase 1 analyses) apply this rule. 
 
 ## Results
 
@@ -1191,7 +1208,9 @@ keep2_retry <- left_join(phase2$keep, retry_flags, by = "participant_id")
 retry_n <- sum(keep2_retry$screener_retry)
 sens <- compact(list(
   "As preregistered (screener retries kept)" = res2,
-  "Screener retries excluded"                = fit_ancova(filter(keep2_retry, !screener_retry))
+  "Screener retries excluded"                = fit_ancova(filter(keep2_retry, !screener_retry)),
+  # Same race recoding as the Phase 1 robustness table: White only if White was the sole answer.
+  "Race coded White only"                    = fit_ancova(mutate(phase2$keep, race_white = as.numeric(race %in% "white")))
 ))
 if (length(sens) > 0) {
   imap_dfr(sens, ~ tibble(Analysis = .y, N = .x$N,
@@ -1199,11 +1218,55 @@ if (length(sens) > 0) {
                           `Difference of differences [95% CI]` = sprintf("%.1f [%.1f, %.1f]", .x$estimate, .x$ci_low, .x$ci_high),
                           `F` = sprintf("F(1, %d) = %.2f", .x$df2, .x$F), p = sprintf("%.3f", .x$p),
                           `Partial η²` = sprintf("%.3f", .x$eta_p2))) |>
-    knitr::kable(caption = sprintf("Phase 2 sensitivity analysis (not preregistered): the key test with and without the %d analysed participant(s) who answered \"No\" to the freshman question, reloaded, and answered \"Yes\".", retry_n))
+    knitr::kable(caption = sprintf("Phase 2 sensitivity analysis (not preregistered): the key test with and without the %d analysed participant(s) who answered \"No\" to the freshman question, reloaded, and answered \"Yes\"; and with the %d participant(s) who selected White and another group coded non-White (the preregistration codes them White).", retry_n, sum(phase2$keep$race_white == 1 & !(phase2$keep$race %in% "white"))))
 } else {
   message("Phase 2 sensitivity analysis not run yet: the ANCOVA needs every cell represented.")
 }
 ```
+
+```{r}
+#| label: phase2-nonfreshman-test
+#| eval: !expr have_phase2
+# Exploratory (not preregistered): a direct test of the non-freshman explanation. If the
+# screener retries (likely not freshmen) drive the reversal, the Social Class x Letter
+# interaction should differ between them and everyone else. One ANCOVA with the same
+# covariates as the key test, adding screener retry (coded +/-0.5) and all its interactions
+# with class and letter; the three-way term tests whether the key interaction differs by
+# group, and the key interaction within each group is a linear combination of the coefficients.
+nf_cells <- count(keep2_retry, screener_retry, social_class, condition, .drop = FALSE)
+if (n_distinct(keep2_retry$screener_retry) == 2 && nrow(nf_cells) == 8 && all(nf_cells$n >= 1)) {
+  dd_nf <- keep2_retry |>
+    mutate(class_c = if_else(social_class == "first-gen", 0.5, -0.5),
+           cond_c  = if_else(condition == "interdependent", 0.5, -0.5),
+           retry_c = if_else(screener_retry, 0.5, -0.5))
+  m_nf <- lm(reformulate(c("class_c * cond_c * retry_c", covariates_with_variance(dd_nf)),
+                         response = "anagrams_solved"), data = dd_nf)
+  a_nf <- car::Anova(m_nf, type = 3)
+  b <- coef(m_nf); V <- vcov(m_nf); tq <- qt(0.975, df.residual(m_nf))
+  within <- function(r) {  # key interaction at retry_c = r
+    w <- setNames(rep(0, length(b)), names(b))
+    w["class_c:cond_c"] <- 1; w["class_c:cond_c:retry_c"] <- r
+    est <- sum(w * b); se <- sqrt(drop(t(w) %*% V %*% w))
+    sprintf("%.1f [%.1f, %.1f]", est, est - tq * se, est + tq * se)
+  }
+  three <- "class_c:cond_c:retry_c"
+  tibble(Group = c("Not screener retries", "Screener retries",
+                   "Difference (retries minus others)"),
+         N = c(sum(!dd_nf$screener_retry), sum(dd_nf$screener_retry), nrow(dd_nf)),
+         `Difference of differences [95% CI]` = c(
+           within(-0.5), within(0.5),
+           sprintf("%.1f [%.1f, %.1f]", b[three], confint(m_nf)[three, 1], confint(m_nf)[three, 2])),
+         Test = c("", "", sprintf("F(1, %d) = %.2f, p = %.3f", a_nf["Residuals", "Df"],
+                                  a_nf[three, "F value"], a_nf[three, "Pr(>F)"]))) |>
+    knitr::kable(caption = sprintf("Exploratory test of the non-freshman explanation (not preregistered): the Social Class × Letter interaction among the %d screener retries and the other %d analysed participants, from one ANCOVA with the preregistered covariates. The last row is the three-way Social Class × Letter × Screener retry interaction. The smallest retry cell has %d participant(s), so the retry estimate is very imprecise.",
+                                   sum(dd_nf$screener_retry), sum(!dd_nf$screener_retry),
+                                   min(filter(nf_cells, screener_retry)$n)))
+} else {
+  message("The non-freshman test needs screener retries and other participants in every cell.")
+}
+```
+
+The agent's audit of the code using the adversarial protocol review skill against the paper revealed no errors. 
 
 ```{r}
 #| label: phase2-manipulation-check
@@ -1266,7 +1329,7 @@ if (n_distinct(pooled$phase) == 2 && nrow(pooled_cells) == 4 && all(pooled_cells
          Test = sprintf("F(1, %d) = %.2f", a_pooled["Residuals", "Df"], a_pooled[term, "F value"]),
          p = a_pooled[term, "Pr(>F)"],
          `Partial η²` = a_pooled[term, "F value"] / (a_pooled[term, "F value"] + a_pooled["Residuals", "Df"]),
-         `Difference of differences` = unname(coef(m_pooled)[term]),
+         `Difference of differences` = sprintf("%.1f", unname(coef(m_pooled)[term])),
          `95% CI` = sprintf("[%.1f, %.1f]", confint(m_pooled)[term, 1], confint(m_pooled)[term, 2])) |>
     knitr::kable(digits = 3, caption = "Exploratory pooled estimate of the Social Class × Letter interaction across both phases, ANCOVA with race, high school GPA and phase as covariates.")
 } else {
@@ -1293,14 +1356,14 @@ has_race <- function(race, r) str_detect(coalesce(race, ""), paste0("(^|;)", r, 
 demo_col <- function(k) {
   if (is.null(k) || nrow(k) == 0) return(rep("–", 13))
   fg <- k$social_class == "first-gen"
-  c(nrow(k), sprintf("%d / %d", sum(fg), sum(!fg)), msd(k$age), pct(k$sex %in% "Female"),
+  c(nrow(k), sprintf("%d / %d", sum(fg), sum(!fg)), msd(k$age), pct(k$gender %in% "Woman"),
     msd(k$hs_gpa), msd(k$household_income[fg]), msd(k$household_income[!fg]),
     pct(has_race(k$race, "white")), pct(has_race(k$race, "asian")),
     pct(has_race(k$race, "latino")), pct(has_race(k$race, "black")),
     pct(has_race(k$race, "american_indian")),
     pct(has_race(k$race, "pacific_islander") | has_race(k$race, "other") | is.na(k$race) | k$race_declined))
 }
-tibble(Characteristic = c("N", "First-gen / continuing-gen", "Age, M (SD)", "Female",
+tibble(Characteristic = c("N", "First-gen / continuing-gen", "Age, M (SD)", "Women (original: female)",
                           "High school GPA, M (SD)", "Household income, first-gen, M (SD)",
                           "Household income, continuing-gen, M (SD)", "White", "Asian or Asian American",
                           "Latino/a/x or Hispanic", "Black or African American",
@@ -1315,13 +1378,13 @@ tibble(Characteristic = c("N", "First-gen / continuing-gen", "Age, M (SD)", "Fem
 #| label: phase2-balance-covariates
 #| eval: !expr have_phase2
 # Exploratory: the Phase 2 key test with the demographic covariates that are imbalanced. Each
-# candidate (age, female, White vs not, high school GPA, household income; parent education
+# candidate (age, woman, White vs not, high school GPA, household income; parent education
 # is left out because it defines social class) is compared between social classes and between
 # letters: Welch t test for a continuous characteristic, Fisher's exact test for a binary one.
 # A candidate with p < .05 in either comparison is a covariate in the refitted ANCOVA, which
 # uses participants with all selected covariates reported.
-k2 <- phase2$keep |> mutate(female = if_else(is.na(sex), NA_real_, as.numeric(sex == "Female")))
-candidates <- c(Age = "age", Female = "female", `White (vs not)` = "race_white",
+k2 <- phase2$keep |> mutate(woman = if_else(is.na(gender), NA_real_, as.numeric(gender == "Woman")))
+candidates <- c(Age = "age", Women = "woman", `White (vs not)` = "race_white",
                 `High school GPA` = "hs_gpa", `Household income` = "household_income")
 describe <- function(x, binary) if (binary) sprintf("%.0f%%", 100 * mean(x, na.rm = TRUE)) else
   sprintf("%.2f (%.2f)", mean(x, na.rm = TRUE), sd(x, na.rm = TRUE))
@@ -1343,7 +1406,7 @@ balance |>
   transmute(Characteristic, `First-gen`, `Continuing-gen`, `p (social class)` = sprintf("%.3f", p_class),
             Independent, Interdependent, `p (letter)` = sprintf("%.3f", p_letter),
             Covariate = if_else(Selected, "Yes", "No")) |>
-  knitr::kable(caption = "Exploratory: Phase 2 demographic balance between social classes and between letters. Values are M (SD), or % for female and White. p values are Welch t tests (continuous) or Fisher's exact tests (binary). A characteristic with p < .05 in either comparison is used as a covariate in the next table.")
+  knitr::kable(caption = "Exploratory: Phase 2 demographic balance between social classes and between letters. Values are M (SD), or % for women and White. p values are Welch t tests (continuous) or Fisher's exact tests (binary). A characteristic with p < .05 in either comparison is used as a covariate in the next table.")
 
 selected <- balance$variable[balance$Selected]
 k2_sel <- drop_na(k2, all_of(selected))
@@ -1391,42 +1454,25 @@ tibble(Phase = c("Phase 1", "Phase 2"), N = c(length(a1), length(a2)),
 
 ## Discussion
 
-::: {.callout-tip icon="false"}
-## Guidance
+My project aimed to replicate a study which examined whether an experimentally-induced cultural match or mismatch between institutional and students' cultural norms influences performance on an anagram task. In line with the original study, a 2 (social class) x 2 (welcome letter condition) analysis of covariance, controlling for race (White/non-White) and self-reported high school GPA, showed no significant main effects across both Phases. Unlike the original study and Phase 2, however, Phase 1 had race (White/non-White) as a significant covariate. However, I did not replicate the significant social class x welcome letter condition interaction on anagram performance across across Phase 1, F(1, 27) = 0.01, p = .92, and Phase 2, F(1, 74) = 1.03, p = .31. When the university culture was represented as focusing on independence, there were no significant differences in performance between first-generation and continuing-generation students across Phase 1, F (1, 12) = 0.03, p = .87, and Phase 2, F(1, 37) = 0.13, p = .72. This finding contrasts the original study's findings of the independent welcome letter condition, where first-generation students solved significantly fewer anagrams in comparison to continuing-generation students. When the university culture was represented as focusing on interdependence, there were no significant differences in performance between first-generation and continuing-generation students across Phase 1, F(1, 13) = 0.002, p = .97, and Phase 2, F(1, 35) = 1.45, p = .24. This finding is aligned with the original study's findings of the interdependent welcome letter condition, where first-generation students solved as many anagrams as continuing-generation students. 
 
-Compare Phase 2 with Phase 1 and with the original, using the Key
-statistics table and the figure above. Did the precision improve as you
-expected? For a rescue, did addressing the plausible reasons recover the
-effect? For a scientific extension, what does the new condition show?
-End with what the two phases together say about the original finding.
-:::
+Regarding performance across conditions, first-generation students solved a similar number of anagrams in the interdependent condition, compared with the independent condition in Phase 2, F (1, 33) = 0.68, p = .42. Note that Phase 1 results were not estimated because there were too few first-generation participants. This finding contrasts the original study's finding that first-generation students solved significantly more anagrams in the interdependent condition in comparison to the independent condition. Continuing-generation students solved a similar number of anagrams in the interdependent condition, compared with the independent condition in Phase 1, F(1, 26) = 0.02, p = .89, and Phase 2, F(1, 39) = 0.22, p = .64. This finding is aligned with the original study's finding.
 
-I initiated Phase 1 and Phase 2 data collection on October 30, 2026, and November 23, 2026, respectively.  Despite the extended timeline for data collection, I did not reach my target sample size of 224 and 200 for Phase 1 and Phase 2, respectively. For Phase 1, recruitment was difficult because I only had access to a limited number of eligible participants via the Psych 1 study pool. Although I had entertained the idea of recruiting via other channels, such as through flyers and emails, the limitations of the class IRB prevented me from moving forward with this approach. This contrasts the approach taken by the original authors, who recruited more broadly to the general first-year undergraduate population. For Phase 2, I had expected that recruitment would be easier because of the availability of a larger participant pool. However, recruitment proved to be slow because although Prolific provided the eligibility filter of whether participants were currently enrolled in college or university, I could not automatically filter for participants who were first-year students. Therefore, this produced an inflated estimate of available participants, which overestimated the feasibility to collect data rapidly. The Prolific pool may have similarly suffered from a limited number of first-year undergraduate students. Future replication work should take into account the length of time required to recruit the appropriate number of participants, as well as consider broadening recruitment channels (e.g., posting flyers at the campus first-generation student office).  
+My Phase 2 rescue attempt did not recover the effect. I attribute this partly to insufficient power to detect the original effect. More specifically, I did not reach my target sample size of 224 and 200 for Phase 1 and Phase 2, respectively. I initiated Phase 1 and Phase 2 data collection on October 30, 2026, and November 23, 2026, respectively, and I closed both studies on Monday, December 7, 2026. For Phase 1, recruitment was difficult because I only had access to a limited number of eligible participants via the Psych 1 study pool. Although I had entertained the idea of recruiting via other channels, such as through flyers and emails, the limitations of the class IRB prevented me from moving forward with this approach. This contrasts the approach taken by the original authors, who recruited more broadly to the general first-year undergraduate population. For Phase 2, I had expected that recruitment would be easier because of the availability of a larger participant pool. However, recruitment proved to be slow because although Prolific provided the eligibility filter of whether participants were currently enrolled in college or university, I could not automatically filter for participants who were first-year students. Therefore, this produced an inflated estimate of available participants, which overestimated the feasibility to collect data rapidly (within the timeline of this course). The Prolific pool may have similarly suffered from a limited number of first-year undergraduate students. Future replication work should take into account the length of time required to recruit the appropriate number of participants, as well as consider broadening recruitment channels (e.g., posting flyers at the campus first-generation student office).  
+As expected, Phase 2 results had greater precision (a smaller confidence interval) in comparison to Phase 1 due to the increased sample size. Additionally, the Phase 2 ceiling effect was reduced, as evidenced by the significant decrease in the mean number of anagrams solved (reduced from 10.9 to 8.5 between Phase 1 and Phase 2), t(69.2) = 2.3, p = .027. Phase 2 reflected a mean solve rate comparable to the original study, due to the increased difficulty in anagrams and reduced task time limit. Despite Phase 2's deviations from the original materials, manipulation check analyses revealed that participants who were assigned the independent welcome letter reported significantly greater agreement that the university expects students to be individually motivated in comparison to participants who were assigned the interdependent welcome letter. Although there were no significant differences between participants assigned to each condition on their agreement that the university expects students to work together with other students, they were trending in the appropriate direction. Future replication work should investigate ways to strengthen the interdependent welcome letter condition. 
 
-As expected, Phase 2 results had greater precision (a smaller confidence interval) in comparison to Phase 1 due to the increased sample size. Additionally, the ceiling effect was reduced, and reflected a mean solve rate comparable to the original study, due to the increased difficulty in anagrams and reduced task time limit. 
+Although Phase 2 key analyses were not significant, they were trending in the opposite direction of the original effect. I have thought about several possible explanations. One possibility is simply noise, and with a larger sample, the effect's direction would converge with the original study's. Another explanation is fidelity to the anagram task since I was not able to obtain the original anagrams. While Phase 2's mean number of anagrams solved was closer to the original study's mean, the spread of difficult words and the added time pressure could impact how the welcome letter affects performance (see Phase 2 Changes table row 4). An additional possibility is heterogeneity in effect due to differences in sample demographics. While Prolific allowed ease in filtering out eligible participants, there was no specific filter for first-year college students. Since non-first year college students can access the study, they may have taken part in the study, after re-attempting the screening question of "Are you a freshman?" Exploratory analyses of browser identifiers revealed that fourteen participants switched their answer to the first-year question from "No" to "Yes", and 13 of them are in the analyzed sample. Theoretically, the experience of a cultural match or mismatch would be strongest during the first-year of college, and if non-first year students are included in Phase 2, this represents a deviation from the original study's sampling frame. I investigated this further by testing whether the Social Class x Welcome Letter Condition x Retry interaction was significant. The two groups did not differ, F(1, 70) = 0.39, p = .54. Since there were two participants in the smallest retry cell, these findings cannot definitively rule out the possible explanation. 
 
-Contrary to expectations, although Phase 2 results were not significant, they were trending in the opposite direction of the original effect. Several possible explanations: (1) this reflects noise, (2) fidelity issues with Prolific participants - non-first year students may have taken part in the study, effect may be different among older or non-traditional students. Significant differences in participant demographics between Phase 1 and Phase 2. Phase 1 demographics reflect original study's demographics. 
-Rule out manipulation check issue because the independent manipulation 
+Similarly, the effect may be different among older or non-traditional students. In comparison to the original study and Phase 1, Prolific participants tend to be older (mean age in original study = 18.2 vs. mean age in Phase 1 = 18.4 vs. mean age in Phase 2 = 25.6). Future replication work that uses the Prolific participant pool should inquire whether participants were first-time freshmen and the type of institution they attend (e.g., teaching-centered, research-centered), as these factors hold theoretical significance to the independent variable (cultural mismatch).  
 
-There were key demographic differences between Phase 1 and Phase 2 participants. Prolific participants tend to be older, come from less wealthy households, and consist of a more diverse racial-ethnic composition. One question I did not ask was whether Prolific participants were first-time freshmen. 
-
- deviates from the original study's recruitment method,  the limited pool of participants  
-
+Phase 1's confidence interval included the original estimate, while Phase 2's confidence interval did not. This indicates that an effect as large as the original's is not well supported even by my best-powered data (Phase 2), though it cannot rule out the absence of an effect either. However, the limitations of my project's sample size limits my ability to conclude whether the original effect was replicable. Through this project, I am more cognizant of the importance of openly sharing all study materials, data set, and analysis codes (which were not made available by the original authors).
 
 # Data and code availability
 
-::: {.callout-tip icon="false"}
-## Guidance
-
-Edit the statement below to match what you are actually sharing.
-Anonymized data and all code should be public; if something cannot be
-shared, say what and why.
-:::
-
 The experiment code, the anonymized data, and the code that produces
 every number in this report are available at
-<https://github.com/psych251/stephens2012>. The experiment itself can be
-taken at <https://psych251.github.io/stephens2012/>. The data contain no
-names, email addresses, IP addresses, or SONA IDs; the file linking
-participants to their SONA IDs is kept privately for credit and is
+<https://github.com/psych251/stephens2012>. The Phase 1 experiment can be
+taken at <https://psych251.github.io/stephens2012/>. The Phase 2 experiment can be taken at <https://psych251.github.io/stephens2012/phase2/>. The data contain no
+names, email addresses, IP addresses, or participant IDs; the file linking
+participants to their IDs is kept privately and is
 not shared.
